@@ -12,13 +12,13 @@
       <namespace name="Playground\Auth\Policies"/>
       <method name="getPackage" signature="getPackage(): string" start="22" end="22" crap="0" executable="0" executed="0" coverage="100"/>
       <method name="getEntity" signature="getEntity(): string" start="24" end="24" crap="0" executable="0" executed="0" coverage="100"/>
-      <method name="getToken" signature="getToken(): ?Laravel\Sanctum\PersonalAccessToken" start="26" end="26" crap="0" executable="0" executed="0" coverage="100"/>
+      <method name="getToken" signature="getToken(): ?PersonalAccessToken" start="26" end="26" crap="0" executable="0" executed="0" coverage="100"/>
       <method name="hasToken" signature="hasToken(): bool" start="28" end="28" crap="0" executable="0" executed="0" coverage="100"/>
-      <method name="setToken" signature="setToken(?Laravel\Sanctum\PersonalAccessToken $token): self" start="30" end="30" crap="0" executable="0" executed="0" coverage="100"/>
+      <method name="setToken" signature="setToken(?PersonalAccessToken $token): self" start="30" end="30" crap="0" executable="0" executed="0" coverage="100"/>
       <method name="privilege" signature="privilege(string $ability): string" start="32" end="54" crap="6" executable="12" executed="12" coverage="100"/>
       <method name="hasPrivilegeWildcard" signature="hasPrivilegeWildcard(string $privilege): bool" start="56" end="74" crap="30" executable="11" executed="0" coverage="0"/>
-      <method name="hasPrivilege" signature="hasPrivilege(Illuminate\Contracts\Auth\Authenticatable $user, string $privilege): bool|\Illuminate\Auth\Access\Response" start="76" end="103" crap="11.06" executable="13" executed="12" coverage="92.307692307692"/>
-      <method name="hasPrivilegeSanctum" signature="hasPrivilegeSanctum(Illuminate\Contracts\Auth\Authenticatable $user, string $privilege): bool|\Illuminate\Auth\Access\Response" start="105" end="165" crap="120.55" executable="31" executed="8" coverage="25.806451612903"/>
+      <method name="hasPrivilege" signature="hasPrivilege(Authenticatable $user, string $privilege): bool|Response" start="76" end="103" crap="11.06" executable="13" executed="12" coverage="92.307692307692"/>
+      <method name="hasPrivilegeSanctum" signature="hasPrivilegeSanctum(Authenticatable $user, string $privilege): bool|Response" start="105" end="165" crap="120.55" executable="31" executed="8" coverage="25.806451612903"/>
     </trait>
     <coverage>
       <line nr="34">

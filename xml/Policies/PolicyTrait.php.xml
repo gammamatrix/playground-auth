@@ -10,15 +10,15 @@
     </totals>
     <trait name="Playground\Auth\Policies\PolicyTrait" start="18" executable="23" executed="22" crap="13">
       <namespace name="Playground\Auth\Policies"/>
-      <method name="hasPrivilege" signature="hasPrivilege(Illuminate\Contracts\Auth\Authenticatable $user, string $privilege): bool|\Illuminate\Auth\Access\Response" start="31" end="31" crap="0" executable="0" executed="0" coverage="100"/>
-      <method name="hasRole" signature="hasRole(Illuminate\Contracts\Auth\Authenticatable $user, string $ability): bool|\Illuminate\Auth\Access\Response" start="33" end="33" crap="0" executable="0" executed="0" coverage="100"/>
+      <method name="hasPrivilege" signature="hasPrivilege(Authenticatable $user, string $privilege): bool|Response" start="31" end="31" crap="0" executable="0" executed="0" coverage="100"/>
+      <method name="hasRole" signature="hasRole(Authenticatable $user, string $ability): bool|Response" start="33" end="33" crap="0" executable="0" executed="0" coverage="100"/>
       <method name="privilege" signature="privilege(string $ability): string" start="35" end="35" crap="0" executable="0" executed="0" coverage="100"/>
       <method name="getEntity" signature="getEntity(): string" start="37" end="40" crap="1" executable="1" executed="1" coverage="100"/>
       <method name="getPackage" signature="getPackage(): string" start="42" end="45" crap="1" executable="1" executed="1" coverage="100"/>
       <method name="hasToken" signature="hasToken(): bool" start="47" end="50" crap="1" executable="1" executed="1" coverage="100"/>
-      <method name="getToken" signature="getToken(): ?Laravel\Sanctum\PersonalAccessToken" start="52" end="55" crap="1" executable="1" executed="1" coverage="100"/>
-      <method name="setToken" signature="setToken(?Laravel\Sanctum\PersonalAccessToken $token): self" start="57" end="62" crap="1" executable="2" executed="2" coverage="100"/>
-      <method name="verify" signature="verify(Illuminate\Contracts\Auth\Authenticatable $user, string $ability): bool|\Illuminate\Auth\Access\Response" start="64" end="88" crap="8.01" executable="17" executed="16" coverage="94.117647058824"/>
+      <method name="getToken" signature="getToken(): ?PersonalAccessToken" start="52" end="55" crap="1" executable="1" executed="1" coverage="100"/>
+      <method name="setToken" signature="setToken(?PersonalAccessToken $token): self" start="57" end="62" crap="1" executable="2" executed="2" coverage="100"/>
+      <method name="verify" signature="verify(Authenticatable $user, string $ability): bool|Response" start="64" end="88" crap="8.01" executable="17" executed="16" coverage="94.117647058824"/>
     </trait>
     <coverage>
       <line nr="39">

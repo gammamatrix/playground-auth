@@ -10,13 +10,13 @@
     </totals>
     <class name="Playground\Auth\Can" start="26" executable="176" executed="0" crap="9312">
       <namespace name="Playground\Auth"/>
-      <method name="matches" signature="matches(?Illuminate\Contracts\Auth\Authenticatable $user): bool" start="68" end="86" crap="56" executable="9" executed="0" coverage="0"/>
-      <method name="init" signature="init(?Illuminate\Contracts\Auth\Authenticatable $user): self" start="88" end="146" crap="210" executable="34" executed="0" coverage="0"/>
-      <method name="reset" signature="reset(?Illuminate\Contracts\Auth\Authenticatable $user): self" start="148" end="155" crap="2" executable="3" executed="0" coverage="0"/>
-      <method name="isGuest" signature="isGuest(?Illuminate\Contracts\Auth\Authenticatable $user): bool" start="157" end="169" crap="20" executable="6" executed="0" coverage="0"/>
-      <method name="map" signature="map(array $privileges, ?Illuminate\Contracts\Auth\Authenticatable $user): array" start="175" end="197" crap="20" executable="13" executed="0" coverage="0"/>
+      <method name="matches" signature="matches(?Authenticatable $user): bool" start="68" end="86" crap="56" executable="9" executed="0" coverage="0"/>
+      <method name="init" signature="init(?Authenticatable $user): self" start="88" end="146" crap="210" executable="34" executed="0" coverage="0"/>
+      <method name="reset" signature="reset(?Authenticatable $user): self" start="148" end="155" crap="2" executable="3" executed="0" coverage="0"/>
+      <method name="isGuest" signature="isGuest(?Authenticatable $user): bool" start="157" end="169" crap="20" executable="6" executed="0" coverage="0"/>
+      <method name="map" signature="map(array $privileges, ?Authenticatable $user): array" start="175" end="197" crap="20" executable="13" executed="0" coverage="0"/>
       <method name="wildcards" signature="wildcards(string $privilege): array" start="202" end="241" crap="90" executable="21" executed="0" coverage="0"/>
-      <method name="access" signature="access(?Illuminate\Contracts\Auth\Authenticatable $user, array $options): Playground\Auth\Permission" start="246" end="403" crap="2652" executable="82" executed="0" coverage="0"/>
+      <method name="access" signature="access(?Authenticatable $user, array $options): Permission" start="246" end="403" crap="2652" executable="82" executed="0" coverage="0"/>
       <method name="withPrivilege" signature="withPrivilege(array $meta): string" start="408" end="422" crap="42" executable="8" executed="0" coverage="0"/>
     </class>
     <source>

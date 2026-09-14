@@ -12,9 +12,9 @@
       <namespace name="Playground\Auth\Policies"/>
       <method name="getRolesForAdmin" signature="getRolesForAdmin(): array" start="50" end="53" crap="1" executable="1" executed="1" coverage="100"/>
       <method name="getRolesForAction" signature="getRolesForAction(): array" start="60" end="63" crap="1" executable="1" executed="1" coverage="100"/>
-      <method name="isRoot" signature="isRoot(Illuminate\Contracts\Auth\Authenticatable $user): bool" start="65" end="74" crap="2" executable="4" executed="4" coverage="100"/>
+      <method name="isRoot" signature="isRoot(Authenticatable $user): bool" start="65" end="74" crap="2" executable="4" executed="4" coverage="100"/>
       <method name="getRolesToView" signature="getRolesToView(): array" start="81" end="84" crap="1" executable="1" executed="1" coverage="100"/>
-      <method name="hasRole" signature="hasRole(Illuminate\Contracts\Auth\Authenticatable $user, string $ability): bool|\Illuminate\Auth\Access\Response" start="86" end="149" crap="17" executable="40" executed="40" coverage="100"/>
+      <method name="hasRole" signature="hasRole(Authenticatable $user, string $ability): bool|Response" start="86" end="149" crap="17" executable="40" executed="40" coverage="100"/>
     </trait>
     <coverage>
       <line nr="52">

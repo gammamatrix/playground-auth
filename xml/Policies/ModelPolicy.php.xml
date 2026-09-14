@@ -10,17 +10,17 @@
     </totals>
     <class name="Playground\Auth\Policies\ModelPolicy" start="18" executable="20" executed="20" crap="13">
       <namespace name="Playground\Auth\Policies"/>
-      <method name="create" signature="create(Illuminate\Contracts\Auth\Authenticatable $user): bool|\Illuminate\Auth\Access\Response" start="23" end="26" crap="1" executable="1" executed="1" coverage="100"/>
-      <method name="delete" signature="delete(Illuminate\Contracts\Auth\Authenticatable $user, Illuminate\Database\Eloquent\Model $model): bool|\Illuminate\Auth\Access\Response" start="33" end="48" crap="2" executable="6" executed="6" coverage="100"/>
-      <method name="detail" signature="detail(Illuminate\Contracts\Auth\Authenticatable $user, Illuminate\Database\Eloquent\Model $model): bool|\Illuminate\Auth\Access\Response" start="53" end="56" crap="1" executable="1" executed="1" coverage="100"/>
-      <method name="edit" signature="edit(Illuminate\Contracts\Auth\Authenticatable $user, ?Illuminate\Database\Eloquent\Model $model): bool|\Illuminate\Auth\Access\Response" start="61" end="64" crap="1" executable="1" executed="1" coverage="100"/>
-      <method name="forceDelete" signature="forceDelete(Illuminate\Contracts\Auth\Authenticatable $user, Illuminate\Database\Eloquent\Model $model): bool|\Illuminate\Auth\Access\Response" start="71" end="74" crap="1" executable="1" executed="1" coverage="100"/>
-      <method name="lock" signature="lock(Illuminate\Contracts\Auth\Authenticatable $user, Illuminate\Database\Eloquent\Model $model): bool|\Illuminate\Auth\Access\Response" start="79" end="82" crap="1" executable="1" executed="1" coverage="100"/>
-      <method name="manage" signature="manage(Illuminate\Contracts\Auth\Authenticatable $user, Illuminate\Database\Eloquent\Model $model): bool|\Illuminate\Auth\Access\Response" start="87" end="90" crap="1" executable="1" executed="1" coverage="100"/>
-      <method name="restore" signature="restore(Illuminate\Contracts\Auth\Authenticatable $user, Illuminate\Database\Eloquent\Model $model): bool|\Illuminate\Auth\Access\Response" start="95" end="98" crap="1" executable="1" executed="1" coverage="100"/>
-      <method name="store" signature="store(Illuminate\Contracts\Auth\Authenticatable $user): bool|\Illuminate\Auth\Access\Response" start="103" end="106" crap="1" executable="1" executed="1" coverage="100"/>
-      <method name="update" signature="update(Illuminate\Contracts\Auth\Authenticatable $user, Illuminate\Database\Eloquent\Model $model): bool|\Illuminate\Auth\Access\Response" start="111" end="123" crap="2" executable="5" executed="5" coverage="100"/>
-      <method name="unlock" signature="unlock(Illuminate\Contracts\Auth\Authenticatable $user, Illuminate\Database\Eloquent\Model $model): bool|\Illuminate\Auth\Access\Response" start="128" end="131" crap="1" executable="1" executed="1" coverage="100"/>
+      <method name="create" signature="create(Authenticatable $user): bool|Response" start="23" end="26" crap="1" executable="1" executed="1" coverage="100"/>
+      <method name="delete" signature="delete(Authenticatable $user, Model $model): bool|Response" start="33" end="48" crap="2" executable="6" executed="6" coverage="100"/>
+      <method name="detail" signature="detail(Authenticatable $user, Model $model): bool|Response" start="53" end="56" crap="1" executable="1" executed="1" coverage="100"/>
+      <method name="edit" signature="edit(Authenticatable $user, ?Model $model): bool|Response" start="61" end="64" crap="1" executable="1" executed="1" coverage="100"/>
+      <method name="forceDelete" signature="forceDelete(Authenticatable $user, Model $model): bool|Response" start="71" end="74" crap="1" executable="1" executed="1" coverage="100"/>
+      <method name="lock" signature="lock(Authenticatable $user, Model $model): bool|Response" start="79" end="82" crap="1" executable="1" executed="1" coverage="100"/>
+      <method name="manage" signature="manage(Authenticatable $user, Model $model): bool|Response" start="87" end="90" crap="1" executable="1" executed="1" coverage="100"/>
+      <method name="restore" signature="restore(Authenticatable $user, Model $model): bool|Response" start="95" end="98" crap="1" executable="1" executed="1" coverage="100"/>
+      <method name="store" signature="store(Authenticatable $user): bool|Response" start="103" end="106" crap="1" executable="1" executed="1" coverage="100"/>
+      <method name="update" signature="update(Authenticatable $user, Model $model): bool|Response" start="111" end="123" crap="2" executable="5" executed="5" coverage="100"/>
+      <method name="unlock" signature="unlock(Authenticatable $user, Model $model): bool|Response" start="128" end="131" crap="1" executable="1" executed="1" coverage="100"/>
     </class>
     <coverage>
       <line nr="25">

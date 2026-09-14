@@ -10,9 +10,9 @@
     </totals>
     <class name="Playground\Auth\Policies\Policy" start="19" executable="9" executed="9" crap="7">
       <namespace name="Playground\Auth\Policies"/>
-      <method name="before" signature="before(Illuminate\Contracts\Auth\Authenticatable $user, $ability)" start="34" end="67" crap="5" executable="7" executed="7" coverage="100"/>
-      <method name="index" signature="index(Illuminate\Contracts\Auth\Authenticatable $user): bool|\Illuminate\Auth\Access\Response" start="78" end="96" crap="1" executable="1" executed="1" coverage="100"/>
-      <method name="view" signature="view(Illuminate\Contracts\Auth\Authenticatable $user): bool|\Illuminate\Auth\Access\Response" start="101" end="107" crap="1" executable="1" executed="1" coverage="100"/>
+      <method name="before" signature="before(Authenticatable $user, $ability)" start="34" end="67" crap="5" executable="7" executed="7" coverage="100"/>
+      <method name="index" signature="index(Authenticatable $user): bool|Response" start="78" end="96" crap="1" executable="1" executed="1" coverage="100"/>
+      <method name="view" signature="view(Authenticatable $user): bool|Response" start="101" end="107" crap="1" executable="1" executed="1" coverage="100"/>
     </class>
     <coverage>
       <line nr="38">

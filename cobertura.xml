@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE coverage SYSTEM "http://cobertura.sourceforge.net/xml/coverage-04.dtd">
-<coverage line-rate="0.3616" branch-rate="0" lines-covered="226" lines-valid="625" branches-covered="0" branches-valid="0" complexity="348" version="0.4" timestamp="1780933306">
+<coverage line-rate="0.3616" branch-rate="0" lines-covered="226" lines-valid="625" branches-covered="0" branches-valid="0" complexity="348" version="0.4" timestamp="1789345131">
   <sources>
     <source>/app/src</source>
   </sources>
@@ -9,7 +9,7 @@
       <classes>
         <class name="Playground\Auth\Can" filename="Can.php" line-rate="0" branch-rate="0" complexity="96">
           <methods>
-            <method name="matches" signature="?Illuminate\Contracts\Auth\Authenticatable $user" line-rate="0" branch-rate="0" complexity="7">
+            <method name="matches" signature="?Authenticatable $user" line-rate="0" branch-rate="0" complexity="7">
               <lines>
                 <line number="70" hits="0"/>
                 <line number="71" hits="0"/>
@@ -22,7 +22,7 @@
                 <line number="85" hits="0"/>
               </lines>
             </method>
-            <method name="init" signature="?Illuminate\Contracts\Auth\Authenticatable $user" line-rate="0" branch-rate="0" complexity="14">
+            <method name="init" signature="?Authenticatable $user" line-rate="0" branch-rate="0" complexity="14">
               <lines>
                 <line number="90" hits="0"/>
                 <line number="91" hits="0"/>
@@ -60,14 +60,14 @@
                 <line number="145" hits="0"/>
               </lines>
             </method>
-            <method name="reset" signature="?Illuminate\Contracts\Auth\Authenticatable $user" line-rate="0" branch-rate="0" complexity="1">
+            <method name="reset" signature="?Authenticatable $user" line-rate="0" branch-rate="0" complexity="1">
               <lines>
                 <line number="150" hits="0"/>
                 <line number="152" hits="0"/>
                 <line number="154" hits="0"/>
               </lines>
             </method>
-            <method name="isGuest" signature="?Illuminate\Contracts\Auth\Authenticatable $user" line-rate="0" branch-rate="0" complexity="4">
+            <method name="isGuest" signature="?Authenticatable $user" line-rate="0" branch-rate="0" complexity="4">
               <lines>
                 <line number="159" hits="0"/>
                 <line number="161" hits="0"/>
@@ -77,7 +77,7 @@
                 <line number="168" hits="0"/>
               </lines>
             </method>
-            <method name="map" signature="array $privileges, ?Illuminate\Contracts\Auth\Authenticatable $user" line-rate="0" branch-rate="0" complexity="4">
+            <method name="map" signature="array $privileges, ?Authenticatable $user" line-rate="0" branch-rate="0" complexity="4">
               <lines>
                 <line number="177" hits="0"/>
                 <line number="179" hits="0"/>
@@ -119,7 +119,7 @@
                 <line number="240" hits="0"/>
               </lines>
             </method>
-            <method name="access" signature="?Illuminate\Contracts\Auth\Authenticatable $user, array $options" line-rate="0" branch-rate="0" complexity="51">
+            <method name="access" signature="?Authenticatable $user, array $options" line-rate="0" branch-rate="0" complexity="51">
               <lines>
                 <line number="248" hits="0"/>
                 <line number="250" hits="0"/>
@@ -548,7 +548,7 @@
                 <line number="198" hits="0"/>
               </lines>
             </method>
-            <method name="abilities" signature="Illuminate\Contracts\Auth\Authenticatable $user" line-rate="0" branch-rate="0" complexity="12">
+            <method name="abilities" signature="Authenticatable $user" line-rate="0" branch-rate="0" complexity="12">
               <lines>
                 <line number="206" hits="0"/>
                 <line number="208" hits="0"/>
@@ -571,7 +571,7 @@
                 <line number="235" hits="0"/>
               </lines>
             </method>
-            <method name="init" signature="Illuminate\Contracts\Auth\Authenticatable $user" line-rate="0" branch-rate="0" complexity="24">
+            <method name="init" signature="Authenticatable $user" line-rate="0" branch-rate="0" complexity="24">
               <lines>
                 <line number="240" hits="0"/>
                 <line number="241" hits="0"/>
@@ -623,7 +623,7 @@
                 <line number="325" hits="0"/>
               </lines>
             </method>
-            <method name="listed" signature="Illuminate\Contracts\Auth\Authenticatable $user" line-rate="0" branch-rate="0" complexity="7">
+            <method name="listed" signature="Authenticatable $user" line-rate="0" branch-rate="0" complexity="7">
               <lines>
                 <line number="330" hits="0"/>
                 <line number="331" hits="0"/>
@@ -636,7 +636,7 @@
                 <line number="341" hits="0"/>
               </lines>
             </method>
-            <method name="authorize" signature="Illuminate\Contracts\Auth\Authenticatable $user" line-rate="0" branch-rate="0" complexity="3">
+            <method name="authorize" signature="Authenticatable $user" line-rate="0" branch-rate="0" complexity="3">
               <lines>
                 <line number="351" hits="0"/>
                 <line number="353" hits="0"/>
@@ -645,7 +645,7 @@
                 <line number="359" hits="0"/>
               </lines>
             </method>
-            <method name="sanctum" signature="Illuminate\Contracts\Auth\Authenticatable $user" line-rate="0" branch-rate="0" complexity="9">
+            <method name="sanctum" signature="Authenticatable $user" line-rate="0" branch-rate="0" complexity="9">
               <lines>
                 <line number="370" hits="0"/>
                 <line number="372" hits="0"/>
@@ -898,12 +898,12 @@
       <classes>
         <class name="Playground\Auth\Policies\ModelPolicy" filename="Policies/ModelPolicy.php" line-rate="1" branch-rate="0" complexity="13">
           <methods>
-            <method name="create" signature="Illuminate\Contracts\Auth\Authenticatable $user" line-rate="1" branch-rate="0" complexity="1">
+            <method name="create" signature="Authenticatable $user" line-rate="1" branch-rate="0" complexity="1">
               <lines>
                 <line number="25" hits="2"/>
               </lines>
             </method>
-            <method name="delete" signature="Illuminate\Contracts\Auth\Authenticatable $user, Illuminate\Database\Eloquent\Model $model" line-rate="1" branch-rate="0" complexity="2">
+            <method name="delete" signature="Authenticatable $user, Model $model" line-rate="1" branch-rate="0" complexity="2">
               <lines>
                 <line number="39" hits="3"/>
                 <line number="41" hits="1"/>
@@ -913,42 +913,42 @@
                 <line number="47" hits="2"/>
               </lines>
             </method>
-            <method name="detail" signature="Illuminate\Contracts\Auth\Authenticatable $user, Illuminate\Database\Eloquent\Model $model" line-rate="1" branch-rate="0" complexity="1">
+            <method name="detail" signature="Authenticatable $user, Model $model" line-rate="1" branch-rate="0" complexity="1">
               <lines>
                 <line number="55" hits="2"/>
               </lines>
             </method>
-            <method name="edit" signature="Illuminate\Contracts\Auth\Authenticatable $user, ?Illuminate\Database\Eloquent\Model $model" line-rate="1" branch-rate="0" complexity="1">
+            <method name="edit" signature="Authenticatable $user, ?Model $model" line-rate="1" branch-rate="0" complexity="1">
               <lines>
                 <line number="63" hits="2"/>
               </lines>
             </method>
-            <method name="forceDelete" signature="Illuminate\Contracts\Auth\Authenticatable $user, Illuminate\Database\Eloquent\Model $model" line-rate="1" branch-rate="0" complexity="1">
+            <method name="forceDelete" signature="Authenticatable $user, Model $model" line-rate="1" branch-rate="0" complexity="1">
               <lines>
                 <line number="73" hits="2"/>
               </lines>
             </method>
-            <method name="lock" signature="Illuminate\Contracts\Auth\Authenticatable $user, Illuminate\Database\Eloquent\Model $model" line-rate="1" branch-rate="0" complexity="1">
+            <method name="lock" signature="Authenticatable $user, Model $model" line-rate="1" branch-rate="0" complexity="1">
               <lines>
                 <line number="81" hits="2"/>
               </lines>
             </method>
-            <method name="manage" signature="Illuminate\Contracts\Auth\Authenticatable $user, Illuminate\Database\Eloquent\Model $model" line-rate="1" branch-rate="0" complexity="1">
+            <method name="manage" signature="Authenticatable $user, Model $model" line-rate="1" branch-rate="0" complexity="1">
               <lines>
                 <line number="89" hits="2"/>
               </lines>
             </method>
-            <method name="restore" signature="Illuminate\Contracts\Auth\Authenticatable $user, Illuminate\Database\Eloquent\Model $model" line-rate="1" branch-rate="0" complexity="1">
+            <method name="restore" signature="Authenticatable $user, Model $model" line-rate="1" branch-rate="0" complexity="1">
               <lines>
                 <line number="97" hits="2"/>
               </lines>
             </method>
-            <method name="store" signature="Illuminate\Contracts\Auth\Authenticatable $user" line-rate="1" branch-rate="0" complexity="1">
+            <method name="store" signature="Authenticatable $user" line-rate="1" branch-rate="0" complexity="1">
               <lines>
                 <line number="105" hits="2"/>
               </lines>
             </method>
-            <method name="update" signature="Illuminate\Contracts\Auth\Authenticatable $user, Illuminate\Database\Eloquent\Model $model" line-rate="1" branch-rate="0" complexity="2">
+            <method name="update" signature="Authenticatable $user, Model $model" line-rate="1" branch-rate="0" complexity="2">
               <lines>
                 <line number="115" hits="3"/>
                 <line number="117" hits="1"/>
@@ -957,7 +957,7 @@
                 <line number="122" hits="2"/>
               </lines>
             </method>
-            <method name="unlock" signature="Illuminate\Contracts\Auth\Authenticatable $user, Illuminate\Database\Eloquent\Model $model" line-rate="1" branch-rate="0" complexity="1">
+            <method name="unlock" signature="Authenticatable $user, Model $model" line-rate="1" branch-rate="0" complexity="1">
               <lines>
                 <line number="130" hits="2"/>
               </lines>
@@ -992,7 +992,7 @@
       <classes>
         <class name="Playground\Auth\Policies\Policy" filename="Policies/Policy.php" line-rate="1" branch-rate="0" complexity="7">
           <methods>
-            <method name="before" signature="Illuminate\Contracts\Auth\Authenticatable $user, $ability" line-rate="1" branch-rate="0" complexity="5">
+            <method name="before" signature="Authenticatable $user, $ability" line-rate="1" branch-rate="0" complexity="5">
               <lines>
                 <line number="38" hits="2"/>
                 <line number="39" hits="2"/>
@@ -1003,12 +1003,12 @@
                 <line number="66" hits="1"/>
               </lines>
             </method>
-            <method name="index" signature="Illuminate\Contracts\Auth\Authenticatable $user" line-rate="1" branch-rate="0" complexity="1">
+            <method name="index" signature="Authenticatable $user" line-rate="1" branch-rate="0" complexity="1">
               <lines>
                 <line number="95" hits="2"/>
               </lines>
             </method>
-            <method name="view" signature="Illuminate\Contracts\Auth\Authenticatable $user" line-rate="1" branch-rate="0" complexity="1">
+            <method name="view" signature="Authenticatable $user" line-rate="1" branch-rate="0" complexity="1">
               <lines>
                 <line number="106" hits="3"/>
               </lines>
@@ -1052,13 +1052,13 @@
                 <line number="54" hits="1"/>
               </lines>
             </method>
-            <method name="setToken" signature="?Laravel\Sanctum\PersonalAccessToken $token" line-rate="1" branch-rate="0" complexity="1">
+            <method name="setToken" signature="?PersonalAccessToken $token" line-rate="1" branch-rate="0" complexity="1">
               <lines>
                 <line number="59" hits="1"/>
                 <line number="61" hits="1"/>
               </lines>
             </method>
-            <method name="verify" signature="Illuminate\Contracts\Auth\Authenticatable $user, string $ability" line-rate="0.94117647058824" branch-rate="0" complexity="8">
+            <method name="verify" signature="Authenticatable $user, string $ability" line-rate="0.94117647058824" branch-rate="0" complexity="8">
               <lines>
                 <line number="66" hits="33"/>
                 <line number="67" hits="33"/>
@@ -1143,7 +1143,7 @@
                 <line number="73" hits="0"/>
               </lines>
             </method>
-            <method name="hasPrivilege" signature="Illuminate\Contracts\Auth\Authenticatable $user, string $privilege" line-rate="0.92307692307692" branch-rate="0" complexity="11">
+            <method name="hasPrivilege" signature="Authenticatable $user, string $privilege" line-rate="0.92307692307692" branch-rate="0" complexity="11">
               <lines>
                 <line number="78" hits="5"/>
                 <line number="79" hits="1"/>
@@ -1160,7 +1160,7 @@
                 <line number="102" hits="1"/>
               </lines>
             </method>
-            <method name="hasPrivilegeSanctum" signature="Illuminate\Contracts\Auth\Authenticatable $user, string $privilege" line-rate="0.25806451612903" branch-rate="0" complexity="16">
+            <method name="hasPrivilegeSanctum" signature="Authenticatable $user, string $privilege" line-rate="0.25806451612903" branch-rate="0" complexity="16">
               <lines>
                 <line number="107" hits="1"/>
                 <line number="108" hits="0"/>
@@ -1282,7 +1282,7 @@
                 <line number="62" hits="12"/>
               </lines>
             </method>
-            <method name="isRoot" signature="Illuminate\Contracts\Auth\Authenticatable $user" line-rate="1" branch-rate="0" complexity="2">
+            <method name="isRoot" signature="Authenticatable $user" line-rate="1" branch-rate="0" complexity="2">
               <lines>
                 <line number="67" hits="2"/>
                 <line number="69" hits="2"/>
@@ -1295,7 +1295,7 @@
                 <line number="83" hits="9"/>
               </lines>
             </method>
-            <method name="hasRole" signature="Illuminate\Contracts\Auth\Authenticatable $user, string $ability" line-rate="1" branch-rate="0" complexity="17">
+            <method name="hasRole" signature="Authenticatable $user, string $ability" line-rate="1" branch-rate="0" complexity="17">
               <lines>
                 <line number="88" hits="30"/>
                 <line number="89" hits="30"/>
