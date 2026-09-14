@@ -22,11 +22,11 @@
     ],
     "require": {
         "php": "^8.4",
-        "gammamatrix/playground": "75.x-dev",
+        "gammamatrix/playground": "*",
         "laravel/sanctum": "^4.3"
     },
     "require-dev": {
-        "gammamatrix/playground-test": "75.x-dev",
+        "gammamatrix/playground-test": "*",
         "timacdonald/log-fake": "^2.4"
     },
     "minimum-stability": "dev",
