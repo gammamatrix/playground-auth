@@ -1819,6 +1819,9 @@
         <token name="T_OPEN_BRACKET">(</token>
         <token name="T_VARIABLE">$config</token>
         <token name="T_OPEN_SQUARE">[</token>
+        <token name="T_CONSTANT_ENCAPSED_STRING">'abilities'</token>
+        <token name="T_CLOSE_SQUARE">]</token>
+        <token name="T_OPEN_SQUARE">[</token>
         <token name="T_VARIABLE">$roleGroup</token>
         <token name="T_CLOSE_SQUARE">]</token>
         <token name="T_CLOSE_BRACKET">)</token>
@@ -1828,6 +1831,9 @@
         <token name="T_STRING">is_array</token>
         <token name="T_OPEN_BRACKET">(</token>
         <token name="T_VARIABLE">$config</token>
+        <token name="T_OPEN_SQUARE">[</token>
+        <token name="T_CONSTANT_ENCAPSED_STRING">'abilities'</token>
+        <token name="T_CLOSE_SQUARE">]</token>
         <token name="T_OPEN_SQUARE">[</token>
         <token name="T_VARIABLE">$roleGroup</token>
         <token name="T_CLOSE_SQUARE">]</token>
@@ -1863,6 +1869,9 @@
         <token name="T_WHITESPACE"> </token>
         <token name="T_OPEN_BRACKET">(</token>
         <token name="T_VARIABLE">$config</token>
+        <token name="T_OPEN_SQUARE">[</token>
+        <token name="T_CONSTANT_ENCAPSED_STRING">'abilities'</token>
+        <token name="T_CLOSE_SQUARE">]</token>
         <token name="T_OPEN_SQUARE">[</token>
         <token name="T_VARIABLE">$roleGroup</token>
         <token name="T_CLOSE_SQUARE">]</token>
