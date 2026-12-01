@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <phpunit xmlns="https://schema.phpunit.de/coverage/1.0">
-  <build time="Mon Sep 14 0:18:51 UTC 2026" phpunit="12.3.15" coverage="12.4.0">
-    <runtime name="PHP" version="8.4.25" url="https://www.php.net/"/>
+  <build time="Tue Dec 1 21:50:08 UTC 2026" phpunit="12.3.15" coverage="12.4.0">
+    <runtime name="PHP" version="8.4.28" url="https://www.php.net/"/>
     <driver name="xdebug" version="3.5.3"/>
   </build>
   <project source="/app/src">
@@ -69,10 +69,10 @@
     </tests>
     <directory name="/">
       <totals>
-        <lines total="1863" comments="342" code="1521" executable="625" executed="226" percent="36.16"/>
-        <methods count="56" tested="27" percent="48.21"/>
+        <lines total="2111" comments="404" code="1707" executable="691" executed="223" percent="32.27"/>
+        <methods count="64" tested="27" percent="42.19"/>
         <functions count="0" tested="0" percent="0"/>
-        <classes count="8" tested="3" percent="37.50"/>
+        <classes count="9" tested="3" percent="33.33"/>
         <traits count="3" tested="0" percent="0.00"/>
       </totals>
       <directory name="Console">
@@ -192,6 +192,15 @@
           </totals>
         </file>
       </directory>
+      <file name="Acl.php" href="Acl.php.xml">
+        <totals>
+          <lines total="248" comments="62" code="186" executable="66" executed="0" percent="0.00"/>
+          <methods count="8" tested="0" percent="0.00"/>
+          <functions count="0" tested="0" percent="0"/>
+          <classes count="1" tested="0" percent="0.00"/>
+          <traits count="0" tested="0" percent="0"/>
+        </totals>
+      </file>
       <file name="Can.php" href="Can.php.xml">
         <totals>
           <lines total="424" comments="37" code="387" executable="176" executed="0" percent="0.00"/>
@@ -221,7 +230,7 @@
       </file>
       <file name="ServiceProvider.php" href="ServiceProvider.php.xml">
         <totals>
-          <lines total="178" comments="24" code="154" executable="87" executed="81" percent="93.10"/>
+          <lines total="178" comments="24" code="154" executable="87" executed="78" percent="89.66"/>
           <methods count="4" tested="2" percent="50.00"/>
           <functions count="0" tested="0" percent="0"/>
           <classes count="1" tested="0" percent="0.00"/>

@@ -1,10 +1,184 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE coverage SYSTEM "http://cobertura.sourceforge.net/xml/coverage-04.dtd">
-<coverage line-rate="0.3616" branch-rate="0" lines-covered="226" lines-valid="625" branches-covered="0" branches-valid="0" complexity="348" version="0.4" timestamp="1789345131">
+<coverage line-rate="0.32272069464544" branch-rate="0" lines-covered="223" lines-valid="691" branches-covered="0" branches-valid="0" complexity="409" version="0.4" timestamp="1796161808">
   <sources>
     <source>/app/src</source>
   </sources>
   <packages>
+    <package name="Acl.php" line-rate="0" branch-rate="0" complexity="61">
+      <classes>
+        <class name="Playground\Auth\Acl" filename="Acl.php" line-rate="0" branch-rate="0" complexity="61">
+          <methods>
+            <method name="config" signature="" line-rate="0" branch-rate="0" complexity="15">
+              <lines>
+                <line number="85" hits="0"/>
+                <line number="87" hits="0"/>
+                <line number="88" hits="0"/>
+                <line number="91" hits="0"/>
+                <line number="92" hits="0"/>
+                <line number="93" hits="0"/>
+                <line number="95" hits="0"/>
+                <line number="97" hits="0"/>
+                <line number="100" hits="0"/>
+                <line number="102" hits="0"/>
+                <line number="105" hits="0"/>
+                <line number="106" hits="0"/>
+                <line number="107" hits="0"/>
+                <line number="109" hits="0"/>
+                <line number="110" hits="0"/>
+                <line number="113" hits="0"/>
+                <line number="114" hits="0"/>
+                <line number="116" hits="0"/>
+                <line number="117" hits="0"/>
+                <line number="118" hits="0"/>
+              </lines>
+            </method>
+            <method name="configPackages" signature="array $packages" line-rate="0" branch-rate="0" complexity="5">
+              <lines>
+                <line number="127" hits="0"/>
+                <line number="128" hits="0"/>
+                <line number="129" hits="0"/>
+              </lines>
+            </method>
+            <method name="configForbidden" signature="array $forbidden" line-rate="0" branch-rate="0" complexity="5">
+              <lines>
+                <line number="139" hits="0"/>
+                <line number="141" hits="0"/>
+                <line number="142" hits="0"/>
+                <line number="143" hits="0"/>
+              </lines>
+            </method>
+            <method name="configPermissions" signature="array $permissions" line-rate="0" branch-rate="0" complexity="5">
+              <lines>
+                <line number="153" hits="0"/>
+                <line number="154" hits="0"/>
+                <line number="155" hits="0"/>
+                <line number="156" hits="0"/>
+              </lines>
+            </method>
+            <method name="configPrivileges" signature="array $privileges" line-rate="0" branch-rate="0" complexity="5">
+              <lines>
+                <line number="166" hits="0"/>
+                <line number="167" hits="0"/>
+                <line number="168" hits="0"/>
+              </lines>
+            </method>
+            <method name="configRoles" signature="array $roles" line-rate="0" branch-rate="0" complexity="11">
+              <lines>
+                <line number="178" hits="0"/>
+                <line number="180" hits="0"/>
+                <line number="181" hits="0"/>
+                <line number="182" hits="0"/>
+                <line number="183" hits="0"/>
+                <line number="184" hits="0"/>
+                <line number="185" hits="0"/>
+                <line number="186" hits="0"/>
+                <line number="187" hits="0"/>
+                <line number="188" hits="0"/>
+                <line number="189" hits="0"/>
+                <line number="190" hits="0"/>
+                <line number="191" hits="0"/>
+              </lines>
+            </method>
+            <method name="get" signature="" line-rate="0" branch-rate="0" complexity="1">
+              <lines>
+                <line number="212" hits="0"/>
+                <line number="213" hits="0"/>
+                <line number="215" hits="0"/>
+              </lines>
+            </method>
+            <method name="abilities" signature="" line-rate="0" branch-rate="0" complexity="14">
+              <lines>
+                <line number="220" hits="0"/>
+                <line number="222" hits="0"/>
+                <line number="223" hits="0"/>
+                <line number="224" hits="0"/>
+                <line number="225" hits="0"/>
+                <line number="227" hits="0"/>
+                <line number="228" hits="0"/>
+                <line number="229" hits="0"/>
+                <line number="230" hits="0"/>
+                <line number="231" hits="0"/>
+                <line number="232" hits="0"/>
+                <line number="233" hits="0"/>
+                <line number="234" hits="0"/>
+                <line number="236" hits="0"/>
+                <line number="237" hits="0"/>
+                <line number="238" hits="0"/>
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="85" hits="0"/>
+            <line number="87" hits="0"/>
+            <line number="88" hits="0"/>
+            <line number="91" hits="0"/>
+            <line number="92" hits="0"/>
+            <line number="93" hits="0"/>
+            <line number="95" hits="0"/>
+            <line number="97" hits="0"/>
+            <line number="100" hits="0"/>
+            <line number="102" hits="0"/>
+            <line number="105" hits="0"/>
+            <line number="106" hits="0"/>
+            <line number="107" hits="0"/>
+            <line number="109" hits="0"/>
+            <line number="110" hits="0"/>
+            <line number="113" hits="0"/>
+            <line number="114" hits="0"/>
+            <line number="116" hits="0"/>
+            <line number="117" hits="0"/>
+            <line number="118" hits="0"/>
+            <line number="127" hits="0"/>
+            <line number="128" hits="0"/>
+            <line number="129" hits="0"/>
+            <line number="139" hits="0"/>
+            <line number="141" hits="0"/>
+            <line number="142" hits="0"/>
+            <line number="143" hits="0"/>
+            <line number="153" hits="0"/>
+            <line number="154" hits="0"/>
+            <line number="155" hits="0"/>
+            <line number="156" hits="0"/>
+            <line number="166" hits="0"/>
+            <line number="167" hits="0"/>
+            <line number="168" hits="0"/>
+            <line number="178" hits="0"/>
+            <line number="180" hits="0"/>
+            <line number="181" hits="0"/>
+            <line number="182" hits="0"/>
+            <line number="183" hits="0"/>
+            <line number="184" hits="0"/>
+            <line number="185" hits="0"/>
+            <line number="186" hits="0"/>
+            <line number="187" hits="0"/>
+            <line number="188" hits="0"/>
+            <line number="189" hits="0"/>
+            <line number="190" hits="0"/>
+            <line number="191" hits="0"/>
+            <line number="212" hits="0"/>
+            <line number="213" hits="0"/>
+            <line number="215" hits="0"/>
+            <line number="220" hits="0"/>
+            <line number="222" hits="0"/>
+            <line number="223" hits="0"/>
+            <line number="224" hits="0"/>
+            <line number="225" hits="0"/>
+            <line number="227" hits="0"/>
+            <line number="228" hits="0"/>
+            <line number="229" hits="0"/>
+            <line number="230" hits="0"/>
+            <line number="231" hits="0"/>
+            <line number="232" hits="0"/>
+            <line number="233" hits="0"/>
+            <line number="234" hits="0"/>
+            <line number="236" hits="0"/>
+            <line number="237" hits="0"/>
+            <line number="238" hits="0"/>
+          </lines>
+        </class>
+      </classes>
+    </package>
     <package name="Can.php" line-rate="0" branch-rate="0" complexity="96">
       <classes>
         <class name="Playground\Auth\Can" filename="Can.php" line-rate="0" branch-rate="0" complexity="96">
@@ -1392,9 +1566,9 @@
         </class>
       </classes>
     </package>
-    <package name="ServiceProvider.php" line-rate="0.93103448275862" branch-rate="0" complexity="59">
+    <package name="ServiceProvider.php" line-rate="0.89655172413793" branch-rate="0" complexity="59">
       <classes>
-        <class name="Playground\Auth\ServiceProvider" filename="ServiceProvider.php" line-rate="0.93103448275862" branch-rate="0" complexity="59">
+        <class name="Playground\Auth\ServiceProvider" filename="ServiceProvider.php" line-rate="0.89655172413793" branch-rate="0" complexity="59">
           <methods>
             <method name="boot" signature="" line-rate="1" branch-rate="0" complexity="6">
               <lines>
@@ -1427,7 +1601,7 @@
                 <line number="73" hits="60"/>
               </lines>
             </method>
-            <method name="about" signature="" line-rate="0.92063492063492" branch-rate="0" complexity="51">
+            <method name="about" signature="" line-rate="0.87301587301587" branch-rate="0" complexity="51">
               <lines>
                 <line number="78" hits="60"/>
                 <line number="79" hits="60"/>
@@ -1451,9 +1625,9 @@
                 <line number="103" hits="60"/>
                 <line number="105" hits="60"/>
                 <line number="107" hits="60"/>
-                <line number="108" hits="60"/>
-                <line number="109" hits="60"/>
-                <line number="110" hits="60"/>
+                <line number="108" hits="0"/>
+                <line number="109" hits="0"/>
+                <line number="110" hits="0"/>
                 <line number="114" hits="60"/>
                 <line number="115" hits="60"/>
                 <line number="116" hits="60"/>
@@ -1546,9 +1720,9 @@
             <line number="103" hits="60"/>
             <line number="105" hits="60"/>
             <line number="107" hits="60"/>
-            <line number="108" hits="60"/>
-            <line number="109" hits="60"/>
-            <line number="110" hits="60"/>
+            <line number="108" hits="0"/>
+            <line number="109" hits="0"/>
+            <line number="110" hits="0"/>
             <line number="114" hits="60"/>
             <line number="115" hits="60"/>
             <line number="116" hits="60"/>

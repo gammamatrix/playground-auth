@@ -2,17 +2,17 @@
 <phpunit xmlns="https://schema.phpunit.de/coverage/1.0">
   <file name="ServiceProvider.php" path="/">
     <totals>
-      <lines total="178" comments="24" code="154" executable="87" executed="81" percent="93.10"/>
+      <lines total="178" comments="24" code="154" executable="87" executed="78" percent="89.66"/>
       <methods count="4" tested="2" percent="50.00"/>
       <functions count="0" tested="0" percent="0"/>
       <classes count="1" tested="0" percent="0.00"/>
       <traits count="0" tested="0" percent="0"/>
     </totals>
-    <class name="Playground\Auth\ServiceProvider" start="16" executable="87" executed="81" crap="60.14">
+    <class name="Playground\Auth\ServiceProvider" start="16" executable="87" executed="78" crap="62.85">
       <namespace name="Playground\Auth"/>
       <method name="boot" signature="boot()" start="28" end="59" crap="6" executable="16" executed="16" coverage="100"/>
       <method name="register" signature="register(): void" start="64" end="74" crap="1.00" executable="7" executed="6" coverage="85.714285714286"/>
-      <method name="about" signature="about(): void" start="76" end="171" crap="52.30" executable="63" executed="58" coverage="92.063492063492"/>
+      <method name="about" signature="about(): void" start="76" end="171" crap="56.33" executable="63" executed="55" coverage="87.301587301587"/>
       <method name="version" signature="version(): string" start="173" end="176" crap="1" executable="1" executed="1" coverage="100"/>
     </class>
     <coverage>
@@ -2373,192 +2373,6 @@
         <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
       </line>
       <line nr="107">
-        <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
-        <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
-        <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_create_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_create_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_delete_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_delete_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_delete_locked_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_detail_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_detail_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_edit_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_edit_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_force_delete_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_force_delete_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_lock_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_lock_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_manage_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_manage_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_restore_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_restore_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_store_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_store_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_update_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_update_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_update_locked_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_unlock_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_unlock_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_before_with_root"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_before_with_root_as_secondary_fails"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_index_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_index_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_view_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_view_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_view_with_admin_in_roles"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_get_entity"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_get_package"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_has_token"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_get_token"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_set_token"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_does_not_log_when_app_debugging_is_disabled"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_does_not_log_when_auth_debugging_is_disabled"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_logs_with_debugging_enabled"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_privileges"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_roles"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_user"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_privilege_policy_without_parameter"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_privilege_model_policy_without_parameter"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_user_policy_without_parameter"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_with_package_and_without_parameter"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_with_package_and_entity_and_without_parameter"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_has_privilege"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_has_privilege_with_user_has_privilege"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_has_privilege_with_user_privileges"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_has_privilege_without_privileges_enabled"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_get_roles_for_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_get_roles_for_action"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_get_roles_to_view"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
-        <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
-      </line>
-      <line nr="108">
-        <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
-        <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
-        <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_create_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_create_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_delete_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_delete_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_delete_locked_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_detail_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_detail_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_edit_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_edit_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_force_delete_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_force_delete_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_lock_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_lock_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_manage_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_manage_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_restore_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_restore_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_store_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_store_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_update_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_update_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_update_locked_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_unlock_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_unlock_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_before_with_root"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_before_with_root_as_secondary_fails"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_index_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_index_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_view_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_view_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_view_with_admin_in_roles"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_get_entity"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_get_package"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_has_token"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_get_token"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_set_token"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_does_not_log_when_app_debugging_is_disabled"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_does_not_log_when_auth_debugging_is_disabled"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_logs_with_debugging_enabled"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_privileges"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_roles"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_user"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_privilege_policy_without_parameter"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_privilege_model_policy_without_parameter"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_user_policy_without_parameter"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_with_package_and_without_parameter"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_with_package_and_entity_and_without_parameter"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_has_privilege"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_has_privilege_with_user_has_privilege"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_has_privilege_with_user_privileges"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_has_privilege_without_privileges_enabled"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_get_roles_for_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_get_roles_for_action"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_get_roles_to_view"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
-        <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
-      </line>
-      <line nr="109">
-        <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
-        <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
-        <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_create_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_create_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_delete_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_delete_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_delete_locked_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_detail_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_detail_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_edit_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_edit_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_force_delete_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_force_delete_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_lock_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_lock_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_manage_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_manage_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_restore_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_restore_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_store_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_store_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_update_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_update_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_update_locked_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_unlock_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_unlock_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_before_with_root"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_before_with_root_as_secondary_fails"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_index_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_index_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_view_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_view_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_view_with_admin_in_roles"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_get_entity"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_get_package"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_has_token"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_get_token"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_set_token"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_does_not_log_when_app_debugging_is_disabled"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_does_not_log_when_auth_debugging_is_disabled"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_logs_with_debugging_enabled"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_privileges"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_roles"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_user"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_privilege_policy_without_parameter"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_privilege_model_policy_without_parameter"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_user_policy_without_parameter"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_with_package_and_without_parameter"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_with_package_and_entity_and_without_parameter"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_has_privilege"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_has_privilege_with_user_has_privilege"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_has_privilege_with_user_privileges"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_has_privilege_without_privileges_enabled"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_get_roles_for_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_get_roles_for_action"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_get_roles_to_view"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
-        <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
-      </line>
-      <line nr="110">
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>

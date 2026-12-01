@@ -1,16 +1,104 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <crap_result>
   <project/>
-  <timestamp>2026-09-14 00:18:51</timestamp>
+  <timestamp>2026-12-01 21:50:08</timestamp>
   <stats>
     <name>Method Crap Stats</name>
-    <methodCount>64</methodCount>
-    <crapMethodCount>11</crapMethodCount>
-    <crapLoad>181</crapLoad>
-    <totalCrap>5125.94</totalCrap>
-    <crapMethodPercent>17.19</crapMethodPercent>
+    <methodCount>72</methodCount>
+    <crapMethodCount>14</crapMethodCount>
+    <crapLoad>225</crapLoad>
+    <totalCrap>5833.97</totalCrap>
+    <crapMethodPercent>19.44</crapMethodPercent>
   </stats>
   <methods>
+    <method>
+      <package>Playground\Auth</package>
+      <className>Playground\Auth\Acl</className>
+      <methodName>config</methodName>
+      <methodSignature>config(): void</methodSignature>
+      <fullMethod>config(): void</fullMethod>
+      <crap>240</crap>
+      <complexity>15</complexity>
+      <coverage>0</coverage>
+      <crapLoad>15</crapLoad>
+    </method>
+    <method>
+      <package>Playground\Auth</package>
+      <className>Playground\Auth\Acl</className>
+      <methodName>configPackages</methodName>
+      <methodSignature>configPackages(array $packages): void</methodSignature>
+      <fullMethod>configPackages(array $packages): void</fullMethod>
+      <crap>30</crap>
+      <complexity>5</complexity>
+      <coverage>0</coverage>
+      <crapLoad>0</crapLoad>
+    </method>
+    <method>
+      <package>Playground\Auth</package>
+      <className>Playground\Auth\Acl</className>
+      <methodName>configForbidden</methodName>
+      <methodSignature>configForbidden(array $forbidden): void</methodSignature>
+      <fullMethod>configForbidden(array $forbidden): void</fullMethod>
+      <crap>30</crap>
+      <complexity>5</complexity>
+      <coverage>0</coverage>
+      <crapLoad>0</crapLoad>
+    </method>
+    <method>
+      <package>Playground\Auth</package>
+      <className>Playground\Auth\Acl</className>
+      <methodName>configPermissions</methodName>
+      <methodSignature>configPermissions(array $permissions): void</methodSignature>
+      <fullMethod>configPermissions(array $permissions): void</fullMethod>
+      <crap>30</crap>
+      <complexity>5</complexity>
+      <coverage>0</coverage>
+      <crapLoad>0</crapLoad>
+    </method>
+    <method>
+      <package>Playground\Auth</package>
+      <className>Playground\Auth\Acl</className>
+      <methodName>configPrivileges</methodName>
+      <methodSignature>configPrivileges(array $privileges): void</methodSignature>
+      <fullMethod>configPrivileges(array $privileges): void</fullMethod>
+      <crap>30</crap>
+      <complexity>5</complexity>
+      <coverage>0</coverage>
+      <crapLoad>0</crapLoad>
+    </method>
+    <method>
+      <package>Playground\Auth</package>
+      <className>Playground\Auth\Acl</className>
+      <methodName>configRoles</methodName>
+      <methodSignature>configRoles(array $roles): void</methodSignature>
+      <fullMethod>configRoles(array $roles): void</fullMethod>
+      <crap>132</crap>
+      <complexity>11</complexity>
+      <coverage>0</coverage>
+      <crapLoad>11</crapLoad>
+    </method>
+    <method>
+      <package>Playground\Auth</package>
+      <className>Playground\Auth\Acl</className>
+      <methodName>get</methodName>
+      <methodSignature>get(): array</methodSignature>
+      <fullMethod>get(): array</fullMethod>
+      <crap>2</crap>
+      <complexity>1</complexity>
+      <coverage>0</coverage>
+      <crapLoad>0</crapLoad>
+    </method>
+    <method>
+      <package>Playground\Auth</package>
+      <className>Playground\Auth\Acl</className>
+      <methodName>abilities</methodName>
+      <methodSignature>abilities(): void</methodSignature>
+      <fullMethod>abilities(): void</fullMethod>
+      <crap>210</crap>
+      <complexity>14</complexity>
+      <coverage>0</coverage>
+      <crapLoad>14</crapLoad>
+    </method>
     <method>
       <package>Playground\Auth</package>
       <className>Playground\Auth\Can</className>
@@ -699,10 +787,10 @@
       <methodName>about</methodName>
       <methodSignature>about(): void</methodSignature>
       <fullMethod>about(): void</fullMethod>
-      <crap>52.3</crap>
+      <crap>56.33</crap>
       <complexity>51</complexity>
-      <coverage>92.06</coverage>
-      <crapLoad>5</crapLoad>
+      <coverage>87.3</coverage>
+      <crapLoad>7</crapLoad>
     </method>
     <method>
       <package>Playground\Auth</package>
