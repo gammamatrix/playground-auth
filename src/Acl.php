@@ -225,9 +225,9 @@ class Acl
             if (is_array($config) && ! empty($config['abilities']) && is_array($config['abilities'])) {
 
                 foreach ($this->roleGroups as $roleGroup) {
-                    if (! empty($config[$roleGroup]) && is_array($config[$roleGroup])) {
+                    if (! empty($config['abilities'][$roleGroup]) && is_array($config['abilities'][$roleGroup])) {
                         $this->acl['abilities'][$package][$roleGroup] = [];
-                        foreach ($config[$roleGroup] as $ability) {
+                        foreach ($config['abilities'][$roleGroup] as $ability) {
                             if (! empty($ability)
                                 && is_string($ability)
                                 && ! in_array($ability, $this->acl['forbidden'])
