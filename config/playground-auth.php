@@ -221,7 +221,7 @@ return [
     | Abilities
     |--------------------------------------------------------------------------
     |
-    | Root: has all privileges, where applicable.
+    | Root: has all privileges, where applicable. Root users should not use UIs.
     |
     | Admins: have wildcard access, at top level of resources.
     |
@@ -234,9 +234,13 @@ return [
     */
 
     'abilities' => [
-        'root' => [
-            '*',
+        'forbidden' => [
+            // '*',
+            // 'root',
         ],
+        'settablePlayground' => true,
+        'settablePrivileges' => true,
+        'settableRoles' => true,
         'admin' => [
             'app:*',
             'playground:*',
@@ -269,5 +273,139 @@ return [
         //     'playground-auth:logout',
         //     'playground-auth:reset-password',
         // ],
+    ],
+
+    /*
+    |--------------------------------------------------------------------------
+    | Permissions
+    |--------------------------------------------------------------------------
+    |
+    |
+    | @see \Playground\Auth\Acl::DEFAULT_PERMISSIONS
+    */
+
+    'permissions' => [
+        // Default permissions:
+        // 'api',
+        // 'app',
+        // 'create',
+        // 'edit',
+        // 'destroy',
+        // 'lock',
+        // 'index',
+        // 'restore',
+        // 'show',
+        // 'store',
+        // 'unlock',
+        // 'update',
+        // 'view',
+        // 'viewAny',
+    ],
+
+    /*
+    |--------------------------------------------------------------------------
+    | Roles
+    |--------------------------------------------------------------------------
+    |
+    |
+    */
+
+    'roles' => [
+        // Admins may be promoted to wheel.
+        [
+            'id' => 'admin',
+            'label' => 'Admin',
+            'group' => 'admin',
+        ],
+        [
+            'id' => 'client',
+            'label' => 'Client',
+            'group' => 'user',
+        ],
+        [
+            'id' => 'client-admin',
+            'label' => 'Client Admin',
+            'group' => 'admin',
+        ],
+        [
+            'id' => 'guest',
+            'label' => 'Guest',
+            'group' => 'user',
+        ],
+        [
+            'id' => 'manager',
+            'label' => 'Manager',
+            'group' => 'admin',
+        ],
+        [
+            'id' => 'manager-admin',
+            'label' => 'Manager Admin',
+            'group' => 'admin',
+        ],
+        [
+            'id' => 'nobody',
+            'label' => 'Nobody',
+            'group' => 'user',
+        ],
+        [
+            'id' => 'partner',
+            'label' => 'Partner',
+            'group' => 'user',
+        ],
+        [
+            'id' => 'partner-admin',
+            'label' => 'Partner Admin',
+            'group' => 'admin',
+        ],
+        [
+            'id' => 'publisher',
+            'label' => 'Publisher',
+            'group' => 'admin',
+        ],
+        [
+            'id' => 'publisher-admin',
+            'label' => 'Publisher Admin',
+            'group' => 'admin',
+        ],
+        [
+            'id' => 'sales',
+            'label' => 'Sales',
+            'group' => 'admin',
+        ],
+        [
+            'id' => 'sales-admin',
+            'label' => 'Sales Admin',
+            'group' => 'admin',
+        ],
+        [
+            'id' => 'support',
+            'label' => 'Support',
+            'group' => 'user',
+        ],
+        [
+            'id' => 'support-admin',
+            'label' => 'Support Admin',
+            'group' => 'admin',
+        ],
+        [
+            'id' => 'user',
+            'label' => 'User',
+            'group' => 'user',
+        ],
+        [
+            'id' => 'user-admin',
+            'label' => 'User Admin',
+            'group' => 'admin',
+        ],
+        [
+            'id' => 'vendor',
+            'label' => 'Vendor',
+            'group' => 'user',
+        ],
+        [
+            'id' => 'vendor-admin',
+            'label' => 'Vendor Admin',
+            'group' => 'admin',
+        ],
     ],
 ];
