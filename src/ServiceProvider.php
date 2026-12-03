@@ -44,6 +44,7 @@ class ServiceProvider extends AuthServiceProvider
             if ($this->app->runningInConsole()) {
                 if (! empty($config['load']['commands'])) {
                     $this->commands([
+                        Console\Commands\CreateUser::class,
                         Console\Commands\HashPassword::class,
                     ]);
                 }
