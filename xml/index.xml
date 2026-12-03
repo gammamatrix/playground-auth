@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <phpunit xmlns="https://schema.phpunit.de/coverage/1.0">
-  <build time="Tue Dec 1 22:58:07 UTC 2026" phpunit="12.3.15" coverage="12.4.0">
+  <build time="Thu Dec 3 5:38:23 UTC 2026" phpunit="12.3.15" coverage="12.4.0">
     <runtime name="PHP" version="8.4.28" url="https://www.php.net/"/>
     <driver name="xdebug" version="3.5.3"/>
   </build>
@@ -69,28 +69,37 @@
     </tests>
     <directory name="/">
       <totals>
-        <lines total="2111" comments="404" code="1707" executable="691" executed="223" percent="32.27"/>
-        <methods count="64" tested="27" percent="42.19"/>
+        <lines total="2282" comments="425" code="1857" executable="769" executed="224" percent="29.13"/>
+        <methods count="66" tested="27" percent="40.91"/>
         <functions count="0" tested="0" percent="0"/>
-        <classes count="9" tested="3" percent="33.33"/>
+        <classes count="10" tested="3" percent="30.00"/>
         <traits count="3" tested="0" percent="0.00"/>
       </totals>
       <directory name="Console">
         <totals>
-          <lines total="74" comments="20" code="54" executable="16" executed="15" percent="93.75"/>
-          <methods count="1" tested="0" percent="0.00"/>
+          <lines total="244" comments="41" code="203" executable="93" executed="15" percent="16.13"/>
+          <methods count="3" tested="0" percent="0.00"/>
           <functions count="0" tested="0" percent="0"/>
-          <classes count="1" tested="0" percent="0.00"/>
+          <classes count="2" tested="0" percent="0.00"/>
           <traits count="0" tested="0" percent="0"/>
         </totals>
         <directory name="Commands">
           <totals>
-            <lines total="74" comments="20" code="54" executable="16" executed="15" percent="93.75"/>
-            <methods count="1" tested="0" percent="0.00"/>
+            <lines total="244" comments="41" code="203" executable="93" executed="15" percent="16.13"/>
+            <methods count="3" tested="0" percent="0.00"/>
             <functions count="0" tested="0" percent="0"/>
-            <classes count="1" tested="0" percent="0.00"/>
+            <classes count="2" tested="0" percent="0.00"/>
             <traits count="0" tested="0" percent="0"/>
           </totals>
+          <file name="CreateUser.php" href="Console/Commands/CreateUser.php.xml">
+            <totals>
+              <lines total="170" comments="21" code="149" executable="77" executed="0" percent="0.00"/>
+              <methods count="2" tested="0" percent="0.00"/>
+              <functions count="0" tested="0" percent="0"/>
+              <classes count="1" tested="0" percent="0.00"/>
+              <traits count="0" tested="0" percent="0"/>
+            </totals>
+          </file>
           <file name="HashPassword.php" href="Console/Commands/HashPassword.php.xml">
             <totals>
               <lines total="74" comments="20" code="54" executable="16" executed="15" percent="93.75"/>
@@ -230,7 +239,7 @@
       </file>
       <file name="ServiceProvider.php" href="ServiceProvider.php.xml">
         <totals>
-          <lines total="178" comments="24" code="154" executable="87" executed="78" percent="89.66"/>
+          <lines total="179" comments="24" code="155" executable="88" executed="79" percent="89.77"/>
           <methods count="4" tested="2" percent="50.00"/>
           <functions count="0" tested="0" percent="0"/>
           <classes count="1" tested="0" percent="0.00"/>

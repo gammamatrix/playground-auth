@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <crap_result>
   <project/>
-  <timestamp>2026-12-01 22:58:07</timestamp>
+  <timestamp>2026-12-03 05:38:23</timestamp>
   <stats>
     <name>Method Crap Stats</name>
-    <methodCount>72</methodCount>
-    <crapMethodCount>14</crapMethodCount>
-    <crapLoad>225</crapLoad>
-    <totalCrap>5833.97</totalCrap>
-    <crapMethodPercent>19.44</crapMethodPercent>
+    <methodCount>74</methodCount>
+    <crapMethodCount>16</crapMethodCount>
+    <crapLoad>249</crapLoad>
+    <totalCrap>6153.97</totalCrap>
+    <crapMethodPercent>21.62</crapMethodPercent>
   </stats>
   <methods>
     <method>
@@ -186,6 +186,28 @@
       <complexity>6</complexity>
       <coverage>0</coverage>
       <crapLoad>0</crapLoad>
+    </method>
+    <method>
+      <package>Playground\Auth\Console\Commands</package>
+      <className>Playground\Auth\Console\Commands\CreateUser</className>
+      <methodName>handle</methodName>
+      <methodSignature>handle(): int</methodSignature>
+      <fullMethod>handle(): int</fullMethod>
+      <crap>210</crap>
+      <complexity>14</complexity>
+      <coverage>0</coverage>
+      <crapLoad>14</crapLoad>
+    </method>
+    <method>
+      <package>Playground\Auth\Console\Commands</package>
+      <className>Playground\Auth\Console\Commands\CreateUser</className>
+      <methodName>getUserModelClass</methodName>
+      <methodSignature>getUserModelClass(?string $type): ?string</methodSignature>
+      <fullMethod>getUserModelClass(?string $type): ?string</fullMethod>
+      <crap>110</crap>
+      <complexity>10</complexity>
+      <coverage>0</coverage>
+      <crapLoad>10</crapLoad>
     </method>
     <method>
       <package>Playground\Auth\Console\Commands</package>

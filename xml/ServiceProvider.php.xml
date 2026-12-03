@@ -2,18 +2,18 @@
 <phpunit xmlns="https://schema.phpunit.de/coverage/1.0">
   <file name="ServiceProvider.php" path="/">
     <totals>
-      <lines total="178" comments="24" code="154" executable="87" executed="78" percent="89.66"/>
+      <lines total="179" comments="24" code="155" executable="88" executed="79" percent="89.77"/>
       <methods count="4" tested="2" percent="50.00"/>
       <functions count="0" tested="0" percent="0"/>
       <classes count="1" tested="0" percent="0.00"/>
       <traits count="0" tested="0" percent="0"/>
     </totals>
-    <class name="Playground\Auth\ServiceProvider" start="16" executable="87" executed="78" crap="62.85">
+    <class name="Playground\Auth\ServiceProvider" start="16" executable="88" executed="79" crap="62.72">
       <namespace name="Playground\Auth"/>
-      <method name="boot" signature="boot()" start="28" end="59" crap="6" executable="16" executed="16" coverage="100"/>
-      <method name="register" signature="register(): void" start="64" end="74" crap="1.00" executable="7" executed="6" coverage="85.714285714286"/>
-      <method name="about" signature="about(): void" start="76" end="171" crap="56.33" executable="63" executed="55" coverage="87.301587301587"/>
-      <method name="version" signature="version(): string" start="173" end="176" crap="1" executable="1" executed="1" coverage="100"/>
+      <method name="boot" signature="boot()" start="28" end="60" crap="6" executable="17" executed="17" coverage="100"/>
+      <method name="register" signature="register(): void" start="65" end="75" crap="1.00" executable="7" executed="6" coverage="85.714285714286"/>
+      <method name="about" signature="about(): void" start="77" end="172" crap="56.33" executable="63" executed="55" coverage="87.301587301587"/>
+      <method name="version" signature="version(): string" start="174" end="177" crap="1" executable="1" executed="1" coverage="100"/>
     </class>
     <coverage>
       <line nr="33">
@@ -636,68 +636,6 @@
         <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
         <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
       </line>
-      <line nr="52">
-        <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
-        <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
-        <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_create_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_create_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_delete_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_delete_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_delete_locked_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_detail_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_detail_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_edit_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_edit_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_force_delete_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_force_delete_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_lock_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_lock_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_manage_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_manage_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_restore_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_restore_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_store_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_store_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_update_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_update_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_update_locked_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_unlock_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_unlock_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_before_with_root"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_before_with_root_as_secondary_fails"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_index_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_index_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_view_without_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_view_with_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_view_with_admin_in_roles"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_get_entity"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_get_package"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_has_token"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_get_token"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_set_token"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_does_not_log_when_app_debugging_is_disabled"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_does_not_log_when_auth_debugging_is_disabled"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_logs_with_debugging_enabled"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_privileges"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_roles"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_user"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_privilege_policy_without_parameter"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_privilege_model_policy_without_parameter"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_user_policy_without_parameter"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_with_package_and_without_parameter"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_with_package_and_entity_and_without_parameter"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_has_privilege"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_has_privilege_with_user_has_privilege"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_has_privilege_with_user_privileges"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_has_privilege_without_privileges_enabled"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_get_roles_for_admin"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_get_roles_for_action"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_get_roles_to_view"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role"/>
-        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
-        <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
-      </line>
       <line nr="53">
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
@@ -822,7 +760,7 @@
         <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
         <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
       </line>
-      <line nr="58">
+      <line nr="55">
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
@@ -884,7 +822,7 @@
         <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
         <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
       </line>
-      <line nr="66">
+      <line nr="59">
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
@@ -1070,7 +1008,7 @@
         <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
         <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
       </line>
-      <line nr="71">
+      <line nr="69">
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
@@ -1132,7 +1070,7 @@
         <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
         <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
       </line>
-      <line nr="73">
+      <line nr="72">
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
@@ -1194,7 +1132,7 @@
         <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
         <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
       </line>
-      <line nr="78">
+      <line nr="74">
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
@@ -1318,7 +1256,7 @@
         <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
         <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
       </line>
-      <line nr="81">
+      <line nr="80">
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
@@ -1442,7 +1380,7 @@
         <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
         <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
       </line>
-      <line nr="84">
+      <line nr="83">
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
@@ -1566,7 +1504,7 @@
         <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
         <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
       </line>
-      <line nr="89">
+      <line nr="86">
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
@@ -1690,7 +1628,7 @@
         <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
         <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
       </line>
-      <line nr="94">
+      <line nr="91">
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
@@ -2310,7 +2248,7 @@
         <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
         <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
       </line>
-      <line nr="105">
+      <line nr="104">
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
@@ -2372,7 +2310,7 @@
         <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
         <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
       </line>
-      <line nr="107">
+      <line nr="106">
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
@@ -2434,7 +2372,7 @@
         <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
         <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
       </line>
-      <line nr="114">
+      <line nr="108">
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
@@ -2620,7 +2558,7 @@
         <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
         <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
       </line>
-      <line nr="121">
+      <line nr="117">
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
@@ -2806,7 +2744,7 @@
         <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
         <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
       </line>
-      <line nr="128">
+      <line nr="124">
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
@@ -2992,7 +2930,7 @@
         <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
         <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
       </line>
-      <line nr="135">
+      <line nr="131">
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
@@ -3240,7 +3178,7 @@
         <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
         <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
       </line>
-      <line nr="143">
+      <line nr="139">
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
@@ -3302,7 +3240,7 @@
         <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
         <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
       </line>
-      <line nr="145">
+      <line nr="144">
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
@@ -3488,7 +3426,7 @@
         <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
         <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
       </line>
-      <line nr="149">
+      <line nr="148">
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
@@ -3550,7 +3488,7 @@
         <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
         <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
       </line>
-      <line nr="151">
+      <line nr="150">
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
@@ -3612,7 +3550,7 @@
         <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
         <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
       </line>
-      <line nr="153">
+      <line nr="152">
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
@@ -4108,7 +4046,7 @@
         <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
         <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
       </line>
-      <line nr="162">
+      <line nr="161">
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
@@ -4418,7 +4356,7 @@
         <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
         <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
       </line>
-      <line nr="168">
+      <line nr="167">
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
@@ -4604,7 +4542,69 @@
         <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
         <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
       </line>
-      <line nr="175">
+      <line nr="171">
+        <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
+        <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
+        <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_create_without_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_create_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_delete_without_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_delete_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_delete_locked_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_detail_without_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_detail_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_edit_without_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_edit_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_force_delete_without_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_force_delete_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_lock_without_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_lock_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_manage_without_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_manage_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_restore_without_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_restore_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_store_without_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_store_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_update_without_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_update_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_update_locked_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_unlock_without_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_unlock_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_before_with_root"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_before_with_root_as_secondary_fails"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_index_without_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_index_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_view_without_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_view_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_view_with_admin_in_roles"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_get_entity"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_get_package"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_has_token"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_get_token"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_set_token"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_does_not_log_when_app_debugging_is_disabled"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_does_not_log_when_auth_debugging_is_disabled"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_logs_with_debugging_enabled"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_privileges"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_roles"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_user"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_privilege_policy_without_parameter"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_privilege_model_policy_without_parameter"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_user_policy_without_parameter"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_with_package_and_without_parameter"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_with_package_and_entity_and_without_parameter"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_has_privilege"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_has_privilege_with_user_has_privilege"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_has_privilege_with_user_privileges"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_has_privilege_without_privileges_enabled"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_get_roles_for_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_get_roles_for_action"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_get_roles_to_view"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
+        <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
+      </line>
+      <line nr="176">
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
@@ -4790,7 +4790,69 @@
         <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
         <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
       </line>
-      <line nr="69">
+      <line nr="49">
+        <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
+        <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
+        <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_create_without_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_create_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_delete_without_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_delete_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_delete_locked_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_detail_without_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_detail_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_edit_without_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_edit_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_force_delete_without_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_force_delete_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_lock_without_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_lock_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_manage_without_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_manage_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_restore_without_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_restore_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_store_without_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_store_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_update_without_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_update_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_update_locked_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_unlock_without_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\ModelPolicy\AbstractRoleTest::test_unlock_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_before_with_root"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_before_with_root_as_secondary_fails"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_index_without_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_index_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_view_without_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_view_with_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\Policy\AbstractTest::test_view_with_admin_in_roles"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_get_entity"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_get_package"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_has_token"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_get_token"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_set_token"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_does_not_log_when_app_debugging_is_disabled"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_does_not_log_when_auth_debugging_is_disabled"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_logs_with_debugging_enabled"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_privileges"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_roles"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PolicyTrait\TraitTest::test_verify_user"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_privilege_policy_without_parameter"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_privilege_model_policy_without_parameter"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_user_policy_without_parameter"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_with_package_and_without_parameter"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_privilege_with_package_and_entity_and_without_parameter"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_has_privilege"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_has_privilege_with_user_has_privilege"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_has_privilege_with_user_privileges"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\PrivilegeTrait\TraitTest::test_has_privilege_without_privileges_enabled"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_get_roles_for_admin"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_get_roles_for_action"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_get_roles_to_view"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role"/>
+        <covered by="Tests\Unit\Playground\Auth\Policies\RoleTrait\TraitTest::test_has_role_advanced_role"/>
+        <covered by="Tests\Feature\Playground\Auth\Console\Commands\About\CommandTest::test_command_about_displays_package_information_and_succeed_with_code_0"/>
+      </line>
+      <line nr="70">
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_with_json"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password"/>
         <covered by="Tests\Unit\Playground\Auth\Console\Commands\HashPassword\CommandTest::test_command_auth_hash_password_without_argument_and_fail"/>
@@ -5136,27 +5198,34 @@
       </line>
       <line no="47">
         <token name="T_WHITESPACE">                        </token>
-        <token name="T_NAME_QUALIFIED">Console\Commands\HashPassword</token>
+        <token name="T_NAME_QUALIFIED">Console\Commands\CreateUser</token>
         <token name="T_DOUBLE_COLON">::</token>
         <token name="T_CLASS">class</token>
         <token name="T_COMMA">,</token>
       </line>
       <line no="48">
+        <token name="T_WHITESPACE">                        </token>
+        <token name="T_NAME_QUALIFIED">Console\Commands\HashPassword</token>
+        <token name="T_DOUBLE_COLON">::</token>
+        <token name="T_CLASS">class</token>
+        <token name="T_COMMA">,</token>
+      </line>
+      <line no="49">
         <token name="T_WHITESPACE">                    </token>
         <token name="T_CLOSE_SQUARE">]</token>
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="49">
+      <line no="50">
         <token name="T_WHITESPACE">                </token>
         <token name="T_CLOSE_CURLY">}</token>
       </line>
-      <line no="50"/>
-      <line no="51">
+      <line no="51"/>
+      <line no="52">
         <token name="T_WHITESPACE">                </token>
         <token name="T_COMMENT">// Publish configuration</token>
       </line>
-      <line no="52">
+      <line no="53">
         <token name="T_WHITESPACE">                </token>
         <token name="T_VARIABLE">$this</token>
         <token name="T_OBJECT_OPERATOR">-&gt;</token>
@@ -5164,7 +5233,7 @@
         <token name="T_OPEN_BRACKET">(</token>
         <token name="T_OPEN_SQUARE">[</token>
       </line>
-      <line no="53">
+      <line no="54">
         <token name="T_WHITESPACE">                    </token>
         <token name="T_STRING">sprintf</token>
         <token name="T_OPEN_BRACKET">(</token>
@@ -5198,7 +5267,7 @@
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_COMMA">,</token>
       </line>
-      <line no="54">
+      <line no="55">
         <token name="T_WHITESPACE">                </token>
         <token name="T_CLOSE_SQUARE">]</token>
         <token name="T_COMMA">,</token>
@@ -5207,16 +5276,16 @@
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="55">
+      <line no="56">
         <token name="T_WHITESPACE">            </token>
         <token name="T_CLOSE_CURLY">}</token>
       </line>
-      <line no="56">
+      <line no="57">
         <token name="T_WHITESPACE">        </token>
         <token name="T_CLOSE_CURLY">}</token>
       </line>
-      <line no="57"/>
-      <line no="58">
+      <line no="58"/>
+      <line no="59">
         <token name="T_WHITESPACE">        </token>
         <token name="T_VARIABLE">$this</token>
         <token name="T_OBJECT_OPERATOR">-&gt;</token>
@@ -5225,22 +5294,22 @@
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="59">
+      <line no="60">
         <token name="T_WHITESPACE">    </token>
         <token name="T_CLOSE_CURLY">}</token>
       </line>
-      <line no="60"/>
-      <line no="61">
+      <line no="61"/>
+      <line no="62">
         <token name="T_WHITESPACE">    </token>
         <token name="T_DOC_COMMENT">/**</token>
       </line>
-      <line no="62">
+      <line no="63">
         <token name="T_DOC_COMMENT">     * Register any application services.</token>
       </line>
-      <line no="63">
+      <line no="64">
         <token name="T_DOC_COMMENT">     */</token>
       </line>
-      <line no="64">
+      <line no="65">
         <token name="T_WHITESPACE">    </token>
         <token name="T_PUBLIC">public</token>
         <token name="T_WHITESPACE"> </token>
@@ -5253,18 +5322,18 @@
         <token name="T_WHITESPACE"> </token>
         <token name="T_STRING">void</token>
       </line>
-      <line no="65">
+      <line no="66">
         <token name="T_WHITESPACE">    </token>
         <token name="T_OPEN_CURLY">{</token>
       </line>
-      <line no="66">
+      <line no="67">
         <token name="T_WHITESPACE">        </token>
         <token name="T_VARIABLE">$this</token>
         <token name="T_OBJECT_OPERATOR">-&gt;</token>
         <token name="T_STRING">mergeConfigFrom</token>
         <token name="T_OPEN_BRACKET">(</token>
       </line>
-      <line no="67">
+      <line no="68">
         <token name="T_WHITESPACE">            </token>
         <token name="T_STRING">sprintf</token>
         <token name="T_OPEN_BRACKET">(</token>
@@ -5283,19 +5352,19 @@
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_COMMA">,</token>
       </line>
-      <line no="68">
+      <line no="69">
         <token name="T_WHITESPACE">            </token>
         <token name="T_VARIABLE">$this</token>
         <token name="T_OBJECT_OPERATOR">-&gt;</token>
         <token name="T_STRING">package</token>
       </line>
-      <line no="69">
+      <line no="70">
         <token name="T_WHITESPACE">        </token>
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="70"/>
-      <line no="71">
+      <line no="71"/>
+      <line no="72">
         <token name="T_WHITESPACE">        </token>
         <token name="T_VARIABLE">$this</token>
         <token name="T_OBJECT_OPERATOR">-&gt;</token>
@@ -5313,7 +5382,7 @@
         <token name="T_WHITESPACE"> </token>
         <token name="T_OPEN_CURLY">{</token>
       </line>
-      <line no="72">
+      <line no="73">
         <token name="T_WHITESPACE">            </token>
         <token name="T_RETURN">return</token>
         <token name="T_WHITESPACE"> </token>
@@ -5322,18 +5391,18 @@
         <token name="T_STRING">Can</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="73">
+      <line no="74">
         <token name="T_WHITESPACE">        </token>
         <token name="T_CLOSE_CURLY">}</token>
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="74">
+      <line no="75">
         <token name="T_WHITESPACE">    </token>
         <token name="T_CLOSE_CURLY">}</token>
       </line>
-      <line no="75"/>
-      <line no="76">
+      <line no="76"/>
+      <line no="77">
         <token name="T_WHITESPACE">    </token>
         <token name="T_PUBLIC">public</token>
         <token name="T_WHITESPACE"> </token>
@@ -5346,11 +5415,11 @@
         <token name="T_WHITESPACE"> </token>
         <token name="T_STRING">void</token>
       </line>
-      <line no="77">
+      <line no="78">
         <token name="T_WHITESPACE">    </token>
         <token name="T_OPEN_CURLY">{</token>
       </line>
-      <line no="78">
+      <line no="79">
         <token name="T_WHITESPACE">        </token>
         <token name="T_VARIABLE">$config</token>
         <token name="T_WHITESPACE"> </token>
@@ -5364,7 +5433,7 @@
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="79">
+      <line no="80">
         <token name="T_WHITESPACE">        </token>
         <token name="T_VARIABLE">$config</token>
         <token name="T_WHITESPACE"> </token>
@@ -5385,8 +5454,8 @@
         <token name="T_CLOSE_SQUARE">]</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="80"/>
-      <line no="81">
+      <line no="81"/>
+      <line no="82">
         <token name="T_WHITESPACE">        </token>
         <token name="T_VARIABLE">$load</token>
         <token name="T_WHITESPACE"> </token>
@@ -5425,7 +5494,7 @@
         <token name="T_CLOSE_SQUARE">]</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="82">
+      <line no="83">
         <token name="T_WHITESPACE">        </token>
         <token name="T_VARIABLE">$token</token>
         <token name="T_WHITESPACE"> </token>
@@ -5464,18 +5533,18 @@
         <token name="T_CLOSE_SQUARE">]</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="83"/>
-      <line no="84">
-        <token name="T_WHITESPACE">        </token>
-        <token name="T_VARIABLE">$listed_admins</token>
-        <token name="T_WHITESPACE"> </token>
-        <token name="T_EQUAL">=</token>
-        <token name="T_WHITESPACE"> </token>
-        <token name="T_LNUMBER">0</token>
-        <token name="T_SEMICOLON">;</token>
-      </line>
+      <line no="84"/>
       <line no="85">
         <token name="T_WHITESPACE">        </token>
+        <token name="T_VARIABLE">$listed_admins</token>
+        <token name="T_WHITESPACE"> </token>
+        <token name="T_EQUAL">=</token>
+        <token name="T_WHITESPACE"> </token>
+        <token name="T_LNUMBER">0</token>
+        <token name="T_SEMICOLON">;</token>
+      </line>
+      <line no="86">
+        <token name="T_WHITESPACE">        </token>
         <token name="T_IF">if</token>
         <token name="T_WHITESPACE"> </token>
         <token name="T_OPEN_BRACKET">(</token>
@@ -5502,7 +5571,7 @@
         <token name="T_WHITESPACE"> </token>
         <token name="T_OPEN_CURLY">{</token>
       </line>
-      <line no="86">
+      <line no="87">
         <token name="T_WHITESPACE">            </token>
         <token name="T_VARIABLE">$listed_admins</token>
         <token name="T_WHITESPACE"> </token>
@@ -5517,12 +5586,12 @@
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="87">
+      <line no="88">
         <token name="T_WHITESPACE">        </token>
         <token name="T_CLOSE_CURLY">}</token>
       </line>
-      <line no="88"/>
-      <line no="89">
+      <line no="89"/>
+      <line no="90">
         <token name="T_WHITESPACE">        </token>
         <token name="T_VARIABLE">$listed_managers</token>
         <token name="T_WHITESPACE"> </token>
@@ -5531,7 +5600,7 @@
         <token name="T_LNUMBER">0</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="90">
+      <line no="91">
         <token name="T_WHITESPACE">        </token>
         <token name="T_IF">if</token>
         <token name="T_WHITESPACE"> </token>
@@ -5559,7 +5628,7 @@
         <token name="T_WHITESPACE"> </token>
         <token name="T_OPEN_CURLY">{</token>
       </line>
-      <line no="91">
+      <line no="92">
         <token name="T_WHITESPACE">            </token>
         <token name="T_VARIABLE">$listed_managers</token>
         <token name="T_WHITESPACE"> </token>
@@ -5574,31 +5643,31 @@
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="92">
+      <line no="93">
         <token name="T_WHITESPACE">        </token>
         <token name="T_CLOSE_CURLY">}</token>
       </line>
-      <line no="93"/>
-      <line no="94">
+      <line no="94"/>
+      <line no="95">
         <token name="T_WHITESPACE">        </token>
         <token name="T_VARIABLE">$abilties_root</token>
         <token name="T_WHITESPACE"> </token>
         <token name="T_EQUAL">=</token>
         <token name="T_WHITESPACE"> </token>
         <token name="T_LNUMBER">0</token>
-        <token name="T_SEMICOLON">;</token>
-      </line>
-      <line no="95">
-        <token name="T_WHITESPACE">        </token>
-        <token name="T_VARIABLE">$abilties_root_one</token>
-        <token name="T_WHITESPACE"> </token>
-        <token name="T_EQUAL">=</token>
-        <token name="T_WHITESPACE"> </token>
-        <token name="T_CONSTANT_ENCAPSED_STRING">''</token>
         <token name="T_SEMICOLON">;</token>
       </line>
       <line no="96">
         <token name="T_WHITESPACE">        </token>
+        <token name="T_VARIABLE">$abilties_root_one</token>
+        <token name="T_WHITESPACE"> </token>
+        <token name="T_EQUAL">=</token>
+        <token name="T_WHITESPACE"> </token>
+        <token name="T_CONSTANT_ENCAPSED_STRING">''</token>
+        <token name="T_SEMICOLON">;</token>
+      </line>
+      <line no="97">
+        <token name="T_WHITESPACE">        </token>
         <token name="T_VARIABLE">$abilties_admin</token>
         <token name="T_WHITESPACE"> </token>
         <token name="T_EQUAL">=</token>
@@ -5606,7 +5675,7 @@
         <token name="T_LNUMBER">0</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="97">
+      <line no="98">
         <token name="T_WHITESPACE">        </token>
         <token name="T_VARIABLE">$abilties_admin_one</token>
         <token name="T_WHITESPACE"> </token>
@@ -5615,7 +5684,7 @@
         <token name="T_CONSTANT_ENCAPSED_STRING">''</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="98">
+      <line no="99">
         <token name="T_WHITESPACE">        </token>
         <token name="T_VARIABLE">$abilties_manager</token>
         <token name="T_WHITESPACE"> </token>
@@ -5624,7 +5693,7 @@
         <token name="T_LNUMBER">0</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="99">
+      <line no="100">
         <token name="T_WHITESPACE">        </token>
         <token name="T_VARIABLE">$abilties_manager_one</token>
         <token name="T_WHITESPACE"> </token>
@@ -5633,7 +5702,7 @@
         <token name="T_CONSTANT_ENCAPSED_STRING">''</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="100">
+      <line no="101">
         <token name="T_WHITESPACE">        </token>
         <token name="T_VARIABLE">$abilties_user</token>
         <token name="T_WHITESPACE"> </token>
@@ -5642,7 +5711,7 @@
         <token name="T_LNUMBER">0</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="101">
+      <line no="102">
         <token name="T_WHITESPACE">        </token>
         <token name="T_VARIABLE">$abilties_user_one</token>
         <token name="T_WHITESPACE"> </token>
@@ -5651,7 +5720,7 @@
         <token name="T_CONSTANT_ENCAPSED_STRING">''</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="102">
+      <line no="103">
         <token name="T_WHITESPACE">        </token>
         <token name="T_VARIABLE">$abilties_guest</token>
         <token name="T_WHITESPACE"> </token>
@@ -5660,7 +5729,7 @@
         <token name="T_LNUMBER">0</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="103">
+      <line no="104">
         <token name="T_WHITESPACE">        </token>
         <token name="T_VARIABLE">$abilties_guest_one</token>
         <token name="T_WHITESPACE"> </token>
@@ -5669,8 +5738,8 @@
         <token name="T_CONSTANT_ENCAPSED_STRING">''</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="104"/>
-      <line no="105">
+      <line no="105"/>
+      <line no="106">
         <token name="T_WHITESPACE">        </token>
         <token name="T_IF">if</token>
         <token name="T_WHITESPACE"> </token>
@@ -5698,11 +5767,11 @@
         <token name="T_WHITESPACE"> </token>
         <token name="T_OPEN_CURLY">{</token>
       </line>
-      <line no="106">
+      <line no="107">
         <token name="T_WHITESPACE">            </token>
         <token name="T_COMMENT">// Check abilities: root</token>
       </line>
-      <line no="107">
+      <line no="108">
         <token name="T_WHITESPACE">            </token>
         <token name="T_IF">if</token>
         <token name="T_WHITESPACE"> </token>
@@ -5736,7 +5805,7 @@
         <token name="T_WHITESPACE"> </token>
         <token name="T_OPEN_CURLY">{</token>
       </line>
-      <line no="108">
+      <line no="109">
         <token name="T_WHITESPACE">                </token>
         <token name="T_VARIABLE">$abilties_root</token>
         <token name="T_WHITESPACE"> </token>
@@ -5754,7 +5823,7 @@
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="109">
+      <line no="110">
         <token name="T_WHITESPACE">                </token>
         <token name="T_IF">if</token>
         <token name="T_WHITESPACE"> </token>
@@ -5768,7 +5837,7 @@
         <token name="T_WHITESPACE"> </token>
         <token name="T_OPEN_CURLY">{</token>
       </line>
-      <line no="110">
+      <line no="111">
         <token name="T_WHITESPACE">                    </token>
         <token name="T_VARIABLE">$abilties_root_one</token>
         <token name="T_WHITESPACE"> </token>
@@ -5786,19 +5855,19 @@
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="111">
-        <token name="T_WHITESPACE">                </token>
-        <token name="T_CLOSE_CURLY">}</token>
-      </line>
       <line no="112">
-        <token name="T_WHITESPACE">            </token>
+        <token name="T_WHITESPACE">                </token>
         <token name="T_CLOSE_CURLY">}</token>
       </line>
       <line no="113">
         <token name="T_WHITESPACE">            </token>
-        <token name="T_COMMENT">// Check abilities: admin</token>
+        <token name="T_CLOSE_CURLY">}</token>
       </line>
       <line no="114">
+        <token name="T_WHITESPACE">            </token>
+        <token name="T_COMMENT">// Check abilities: admin</token>
+      </line>
+      <line no="115">
         <token name="T_WHITESPACE">            </token>
         <token name="T_IF">if</token>
         <token name="T_WHITESPACE"> </token>
@@ -5832,7 +5901,7 @@
         <token name="T_WHITESPACE"> </token>
         <token name="T_OPEN_CURLY">{</token>
       </line>
-      <line no="115">
+      <line no="116">
         <token name="T_WHITESPACE">                </token>
         <token name="T_VARIABLE">$abilties_admin</token>
         <token name="T_WHITESPACE"> </token>
@@ -5850,7 +5919,7 @@
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="116">
+      <line no="117">
         <token name="T_WHITESPACE">                </token>
         <token name="T_IF">if</token>
         <token name="T_WHITESPACE"> </token>
@@ -5864,7 +5933,7 @@
         <token name="T_WHITESPACE"> </token>
         <token name="T_OPEN_CURLY">{</token>
       </line>
-      <line no="117">
+      <line no="118">
         <token name="T_WHITESPACE">                    </token>
         <token name="T_VARIABLE">$abilties_admin_one</token>
         <token name="T_WHITESPACE"> </token>
@@ -5882,19 +5951,19 @@
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="118">
-        <token name="T_WHITESPACE">                </token>
-        <token name="T_CLOSE_CURLY">}</token>
-      </line>
       <line no="119">
-        <token name="T_WHITESPACE">            </token>
+        <token name="T_WHITESPACE">                </token>
         <token name="T_CLOSE_CURLY">}</token>
       </line>
       <line no="120">
         <token name="T_WHITESPACE">            </token>
-        <token name="T_COMMENT">// Check abilities: manager</token>
+        <token name="T_CLOSE_CURLY">}</token>
       </line>
       <line no="121">
+        <token name="T_WHITESPACE">            </token>
+        <token name="T_COMMENT">// Check abilities: manager</token>
+      </line>
+      <line no="122">
         <token name="T_WHITESPACE">            </token>
         <token name="T_IF">if</token>
         <token name="T_WHITESPACE"> </token>
@@ -5928,7 +5997,7 @@
         <token name="T_WHITESPACE"> </token>
         <token name="T_OPEN_CURLY">{</token>
       </line>
-      <line no="122">
+      <line no="123">
         <token name="T_WHITESPACE">                </token>
         <token name="T_VARIABLE">$abilties_manager</token>
         <token name="T_WHITESPACE"> </token>
@@ -5946,7 +6015,7 @@
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="123">
+      <line no="124">
         <token name="T_WHITESPACE">                </token>
         <token name="T_IF">if</token>
         <token name="T_WHITESPACE"> </token>
@@ -5960,7 +6029,7 @@
         <token name="T_WHITESPACE"> </token>
         <token name="T_OPEN_CURLY">{</token>
       </line>
-      <line no="124">
+      <line no="125">
         <token name="T_WHITESPACE">                    </token>
         <token name="T_VARIABLE">$abilties_manager_one</token>
         <token name="T_WHITESPACE"> </token>
@@ -5978,19 +6047,19 @@
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="125">
-        <token name="T_WHITESPACE">                </token>
-        <token name="T_CLOSE_CURLY">}</token>
-      </line>
       <line no="126">
-        <token name="T_WHITESPACE">            </token>
+        <token name="T_WHITESPACE">                </token>
         <token name="T_CLOSE_CURLY">}</token>
       </line>
       <line no="127">
         <token name="T_WHITESPACE">            </token>
-        <token name="T_COMMENT">// Check abilities: user</token>
+        <token name="T_CLOSE_CURLY">}</token>
       </line>
       <line no="128">
+        <token name="T_WHITESPACE">            </token>
+        <token name="T_COMMENT">// Check abilities: user</token>
+      </line>
+      <line no="129">
         <token name="T_WHITESPACE">            </token>
         <token name="T_IF">if</token>
         <token name="T_WHITESPACE"> </token>
@@ -6024,7 +6093,7 @@
         <token name="T_WHITESPACE"> </token>
         <token name="T_OPEN_CURLY">{</token>
       </line>
-      <line no="129">
+      <line no="130">
         <token name="T_WHITESPACE">                </token>
         <token name="T_VARIABLE">$abilties_user</token>
         <token name="T_WHITESPACE"> </token>
@@ -6042,7 +6111,7 @@
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="130">
+      <line no="131">
         <token name="T_WHITESPACE">                </token>
         <token name="T_IF">if</token>
         <token name="T_WHITESPACE"> </token>
@@ -6056,7 +6125,7 @@
         <token name="T_WHITESPACE"> </token>
         <token name="T_OPEN_CURLY">{</token>
       </line>
-      <line no="131">
+      <line no="132">
         <token name="T_WHITESPACE">                    </token>
         <token name="T_VARIABLE">$abilties_user_one</token>
         <token name="T_WHITESPACE"> </token>
@@ -6074,19 +6143,19 @@
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="132">
-        <token name="T_WHITESPACE">                </token>
-        <token name="T_CLOSE_CURLY">}</token>
-      </line>
       <line no="133">
-        <token name="T_WHITESPACE">            </token>
+        <token name="T_WHITESPACE">                </token>
         <token name="T_CLOSE_CURLY">}</token>
       </line>
       <line no="134">
         <token name="T_WHITESPACE">            </token>
-        <token name="T_COMMENT">// Check abilities: guest</token>
+        <token name="T_CLOSE_CURLY">}</token>
       </line>
       <line no="135">
+        <token name="T_WHITESPACE">            </token>
+        <token name="T_COMMENT">// Check abilities: guest</token>
+      </line>
+      <line no="136">
         <token name="T_WHITESPACE">            </token>
         <token name="T_IF">if</token>
         <token name="T_WHITESPACE"> </token>
@@ -6120,7 +6189,7 @@
         <token name="T_WHITESPACE"> </token>
         <token name="T_OPEN_CURLY">{</token>
       </line>
-      <line no="136">
+      <line no="137">
         <token name="T_WHITESPACE">                </token>
         <token name="T_VARIABLE">$abilties_guest</token>
         <token name="T_WHITESPACE"> </token>
@@ -6138,7 +6207,7 @@
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="137">
+      <line no="138">
         <token name="T_WHITESPACE">                </token>
         <token name="T_IF">if</token>
         <token name="T_WHITESPACE"> </token>
@@ -6152,7 +6221,7 @@
         <token name="T_WHITESPACE"> </token>
         <token name="T_OPEN_CURLY">{</token>
       </line>
-      <line no="138">
+      <line no="139">
         <token name="T_WHITESPACE">                    </token>
         <token name="T_VARIABLE">$abilties_guest_one</token>
         <token name="T_WHITESPACE"> </token>
@@ -6170,20 +6239,20 @@
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="139">
+      <line no="140">
         <token name="T_WHITESPACE">                </token>
         <token name="T_CLOSE_CURLY">}</token>
       </line>
-      <line no="140">
+      <line no="141">
         <token name="T_WHITESPACE">            </token>
         <token name="T_CLOSE_CURLY">}</token>
       </line>
-      <line no="141">
+      <line no="142">
         <token name="T_WHITESPACE">        </token>
         <token name="T_CLOSE_CURLY">}</token>
       </line>
-      <line no="142"/>
-      <line no="143">
+      <line no="143"/>
+      <line no="144">
         <token name="T_WHITESPACE">        </token>
         <token name="T_VARIABLE">$version</token>
         <token name="T_WHITESPACE"> </token>
@@ -6196,8 +6265,8 @@
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="144"/>
-      <line no="145">
+      <line no="145"/>
+      <line no="146">
         <token name="T_WHITESPACE">        </token>
         <token name="T_STRING">AboutCommand</token>
         <token name="T_DOUBLE_COLON">::</token>
@@ -6215,7 +6284,7 @@
         <token name="T_WHITESPACE"> </token>
         <token name="T_OPEN_SQUARE">[</token>
       </line>
-      <line no="146">
+      <line no="147">
         <token name="T_WHITESPACE">            </token>
         <token name="T_CONSTANT_ENCAPSED_STRING">'&lt;fg=yellow;options=bold&gt;Load&lt;/&gt; Commands'</token>
         <token name="T_WHITESPACE"> </token>
@@ -6240,7 +6309,7 @@
         <token name="T_CONSTANT_ENCAPSED_STRING">'&lt;fg=yellow;options=bold&gt;DISABLED&lt;/&gt;'</token>
         <token name="T_COMMA">,</token>
       </line>
-      <line no="147">
+      <line no="148">
         <token name="T_WHITESPACE">            </token>
         <token name="T_CONSTANT_ENCAPSED_STRING">'&lt;fg=yellow;options=bold&gt;Load&lt;/&gt; Translations'</token>
         <token name="T_WHITESPACE"> </token>
@@ -6265,8 +6334,8 @@
         <token name="T_CONSTANT_ENCAPSED_STRING">'&lt;fg=yellow;options=bold&gt;DISABLED&lt;/&gt;'</token>
         <token name="T_COMMA">,</token>
       </line>
-      <line no="148"/>
-      <line no="149">
+      <line no="149"/>
+      <line no="150">
         <token name="T_WHITESPACE">            </token>
         <token name="T_CONSTANT_ENCAPSED_STRING">'&lt;fg=yellow;options=bold&gt;Debug Mode&lt;/&gt;'</token>
         <token name="T_WHITESPACE"> </token>
@@ -6303,8 +6372,8 @@
         <token name="T_CONSTANT_ENCAPSED_STRING">'&lt;fg=green;options=bold&gt;OFF&lt;/&gt;'</token>
         <token name="T_COMMA">,</token>
       </line>
-      <line no="150"/>
-      <line no="151">
+      <line no="151"/>
+      <line no="152">
         <token name="T_WHITESPACE">            </token>
         <token name="T_CONSTANT_ENCAPSED_STRING">'&lt;fg=cyan;options=bold&gt;Verify&lt;/&gt;'</token>
         <token name="T_WHITESPACE"> </token>
@@ -6348,8 +6417,8 @@
         <token name="T_CONSTANT_ENCAPSED_STRING">''</token>
         <token name="T_COMMA">,</token>
       </line>
-      <line no="152"/>
-      <line no="153">
+      <line no="153"/>
+      <line no="154">
         <token name="T_WHITESPACE">            </token>
         <token name="T_CONSTANT_ENCAPSED_STRING">'&lt;fg=cyan;options=bold&gt;Token&lt;/&gt; [Abilities]'</token>
         <token name="T_WHITESPACE"> </token>
@@ -6381,7 +6450,7 @@
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_COMMA">,</token>
       </line>
-      <line no="154">
+      <line no="155">
         <token name="T_WHITESPACE">            </token>
         <token name="T_CONSTANT_ENCAPSED_STRING">'&lt;fg=cyan;options=bold&gt;Token&lt;/&gt; [Expires]'</token>
         <token name="T_WHITESPACE"> </token>
@@ -6413,7 +6482,7 @@
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_COMMA">,</token>
       </line>
-      <line no="155">
+      <line no="156">
         <token name="T_WHITESPACE">            </token>
         <token name="T_CONSTANT_ENCAPSED_STRING">'&lt;fg=cyan;options=bold&gt;Token&lt;/&gt; [Name]'</token>
         <token name="T_WHITESPACE"> </token>
@@ -6445,7 +6514,7 @@
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_COMMA">,</token>
       </line>
-      <line no="156">
+      <line no="157">
         <token name="T_WHITESPACE">            </token>
         <token name="T_CONSTANT_ENCAPSED_STRING">'&lt;fg=cyan;options=bold&gt;Token Listed Admins&lt;/&gt;'</token>
         <token name="T_WHITESPACE"> </token>
@@ -6476,7 +6545,7 @@
         <token name="T_CONSTANT_ENCAPSED_STRING">'&lt;fg=yellow;options=bold&gt;DISABLED&lt;/&gt;'</token>
         <token name="T_COMMA">,</token>
       </line>
-      <line no="157">
+      <line no="158">
         <token name="T_WHITESPACE">            </token>
         <token name="T_CONSTANT_ENCAPSED_STRING">'&lt;fg=cyan;options=bold&gt;Token Listed Managers&lt;/&gt;'</token>
         <token name="T_WHITESPACE"> </token>
@@ -6507,7 +6576,7 @@
         <token name="T_CONSTANT_ENCAPSED_STRING">'&lt;fg=yellow;options=bold&gt;DISABLED&lt;/&gt;'</token>
         <token name="T_COMMA">,</token>
       </line>
-      <line no="158">
+      <line no="159">
         <token name="T_WHITESPACE">            </token>
         <token name="T_CONSTANT_ENCAPSED_STRING">'&lt;fg=cyan;options=bold&gt;Token Roles&lt;/&gt;'</token>
         <token name="T_WHITESPACE"> </token>
@@ -6532,7 +6601,7 @@
         <token name="T_CONSTANT_ENCAPSED_STRING">'&lt;fg=yellow;options=bold&gt;DISABLED&lt;/&gt;'</token>
         <token name="T_COMMA">,</token>
       </line>
-      <line no="159">
+      <line no="160">
         <token name="T_WHITESPACE">            </token>
         <token name="T_CONSTANT_ENCAPSED_STRING">'&lt;fg=cyan;options=bold&gt;Token Privileges&lt;/&gt;'</token>
         <token name="T_WHITESPACE"> </token>
@@ -6557,7 +6626,7 @@
         <token name="T_CONSTANT_ENCAPSED_STRING">'&lt;fg=yellow;options=bold&gt;DISABLED&lt;/&gt;'</token>
         <token name="T_COMMA">,</token>
       </line>
-      <line no="160">
+      <line no="161">
         <token name="T_WHITESPACE">            </token>
         <token name="T_CONSTANT_ENCAPSED_STRING">'&lt;fg=cyan;options=bold&gt;Token Sanctum&lt;/&gt;'</token>
         <token name="T_WHITESPACE"> </token>
@@ -6582,8 +6651,8 @@
         <token name="T_CONSTANT_ENCAPSED_STRING">'&lt;fg=yellow;options=bold&gt;DISABLED&lt;/&gt;'</token>
         <token name="T_COMMA">,</token>
       </line>
-      <line no="161"/>
-      <line no="162">
+      <line no="162"/>
+      <line no="163">
         <token name="T_WHITESPACE">            </token>
         <token name="T_CONSTANT_ENCAPSED_STRING">'&lt;fg=cyan;options=bold&gt;Abilities&lt;/&gt; [admin]'</token>
         <token name="T_WHITESPACE"> </token>
@@ -6624,7 +6693,7 @@
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_COMMA">,</token>
       </line>
-      <line no="163">
+      <line no="164">
         <token name="T_WHITESPACE">            </token>
         <token name="T_CONSTANT_ENCAPSED_STRING">'&lt;fg=cyan;options=bold&gt;Abilities&lt;/&gt; [guest]'</token>
         <token name="T_WHITESPACE"> </token>
@@ -6665,7 +6734,7 @@
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_COMMA">,</token>
       </line>
-      <line no="164">
+      <line no="165">
         <token name="T_WHITESPACE">            </token>
         <token name="T_CONSTANT_ENCAPSED_STRING">'&lt;fg=cyan;options=bold&gt;Abilities&lt;/&gt; [manager]'</token>
         <token name="T_WHITESPACE"> </token>
@@ -6706,7 +6775,7 @@
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_COMMA">,</token>
       </line>
-      <line no="165">
+      <line no="166">
         <token name="T_WHITESPACE">            </token>
         <token name="T_CONSTANT_ENCAPSED_STRING">'&lt;fg=cyan;options=bold&gt;Abilities&lt;/&gt; [root]'</token>
         <token name="T_WHITESPACE"> </token>
@@ -6747,7 +6816,7 @@
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_COMMA">,</token>
       </line>
-      <line no="166">
+      <line no="167">
         <token name="T_WHITESPACE">            </token>
         <token name="T_CONSTANT_ENCAPSED_STRING">'&lt;fg=cyan;options=bold&gt;Abilities&lt;/&gt; [user]'</token>
         <token name="T_WHITESPACE"> </token>
@@ -6788,8 +6857,8 @@
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_COMMA">,</token>
       </line>
-      <line no="167"/>
-      <line no="168">
+      <line no="168"/>
+      <line no="169">
         <token name="T_WHITESPACE">            </token>
         <token name="T_CONSTANT_ENCAPSED_STRING">'Package'</token>
         <token name="T_WHITESPACE"> </token>
@@ -6800,7 +6869,7 @@
         <token name="T_STRING">package</token>
         <token name="T_COMMA">,</token>
       </line>
-      <line no="169">
+      <line no="170">
         <token name="T_WHITESPACE">            </token>
         <token name="T_CONSTANT_ENCAPSED_STRING">'Version'</token>
         <token name="T_WHITESPACE"> </token>
@@ -6809,18 +6878,18 @@
         <token name="T_VARIABLE">$version</token>
         <token name="T_COMMA">,</token>
       </line>
-      <line no="170">
+      <line no="171">
         <token name="T_WHITESPACE">        </token>
         <token name="T_CLOSE_SQUARE">]</token>
         <token name="T_CLOSE_BRACKET">)</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="171">
+      <line no="172">
         <token name="T_WHITESPACE">    </token>
         <token name="T_CLOSE_CURLY">}</token>
       </line>
-      <line no="172"/>
-      <line no="173">
+      <line no="173"/>
+      <line no="174">
         <token name="T_WHITESPACE">    </token>
         <token name="T_PUBLIC">public</token>
         <token name="T_WHITESPACE"> </token>
@@ -6833,11 +6902,11 @@
         <token name="T_WHITESPACE"> </token>
         <token name="T_STRING">string</token>
       </line>
-      <line no="174">
+      <line no="175">
         <token name="T_WHITESPACE">    </token>
         <token name="T_OPEN_CURLY">{</token>
       </line>
-      <line no="175">
+      <line no="176">
         <token name="T_WHITESPACE">        </token>
         <token name="T_RETURN">return</token>
         <token name="T_WHITESPACE"> </token>
@@ -6846,14 +6915,14 @@
         <token name="T_STRING">VERSION</token>
         <token name="T_SEMICOLON">;</token>
       </line>
-      <line no="176">
+      <line no="177">
         <token name="T_WHITESPACE">    </token>
         <token name="T_CLOSE_CURLY">}</token>
       </line>
-      <line no="177">
+      <line no="178">
         <token name="T_CLOSE_CURLY">}</token>
       </line>
-      <line no="178"/>
+      <line no="179"/>
     </source>
   </file>
 </phpunit>
